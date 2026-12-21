@@ -1,10 +1,3 @@
-/* ==========================================================================
-   NFT Marketplace — project styles
-   Tailwind utilities handle the layout; this file contains only the
-   design-system primitives, responsive container and simple static states.
-   No JavaScript, no animations.
-   ========================================================================== */
-
 :root {
   color-scheme: dark;
   --color-primary: #a259ff;
@@ -76,10 +69,6 @@ button {
   outline-offset: 3px;
 }
 
-/* --------------------------------------------------------------------------
-   Layout primitives
-   -------------------------------------------------------------------------- */
-
 .site-container {
   width: 100%;
   margin-inline: auto;
@@ -100,7 +89,6 @@ button {
   }
 }
 
-/* Section rhythm: mobile/tablet 40 px, desktop 80 px */
 .section-space {
   padding-block: 40px;
 }
@@ -110,10 +98,6 @@ button {
     padding-block: 80px;
   }
 }
-
-/* --------------------------------------------------------------------------
-   Buttons
-   -------------------------------------------------------------------------- */
 
 .btn {
   display: inline-flex;
@@ -165,10 +149,6 @@ button {
   background-color: #f2ecff;
 }
 
-/* --------------------------------------------------------------------------
-   Horizontal card rails (hidden scrollbars, swipeable on touch)
-   -------------------------------------------------------------------------- */
-
 .scroll-row {
   scrollbar-width: none;
   -ms-overflow-style: none;
@@ -180,15 +160,10 @@ button {
   display: none;
 }
 
-/* --------------------------------------------------------------------------
-   Header navigation
-   -------------------------------------------------------------------------- */
-
 .nav-link:hover {
   background-color: rgba(255, 255, 255, 0.06);
 }
 
-/* Mobile menu built on <details>/<summary> */
 .mobile-nav > summary {
   list-style: none;
 }
@@ -213,10 +188,6 @@ button {
   background-color: rgba(162, 89, 255, 0.16);
 }
 
-/* --------------------------------------------------------------------------
-   NFT highlight
-   -------------------------------------------------------------------------- */
-
 .highlight-bg {
   object-position: center 38%;
 }
@@ -226,10 +197,6 @@ button {
     object-position: center 36%;
   }
 }
-
-/* --------------------------------------------------------------------------
-   Subscribe forms
-   -------------------------------------------------------------------------- */
 
 .subscribe-input::placeholder {
   color: #2b2b2b;
@@ -245,10 +212,6 @@ button {
   outline-offset: 3px;
 }
 
-/* --------------------------------------------------------------------------
-   Create Account form fields
-   -------------------------------------------------------------------------- */
-
 .form-input::placeholder {
   color: #2b2b2b;
   opacity: 1;
@@ -263,10 +226,6 @@ button {
   outline-offset: 3px;
 }
 
-/* --------------------------------------------------------------------------
-   Marketplace search field
-   -------------------------------------------------------------------------- */
-
 .search-input::placeholder {
   color: #858584;
   opacity: 1;
@@ -280,10 +239,6 @@ button {
   outline: 2px solid var(--color-primary);
   outline-offset: 3px;
 }
-
-/* --------------------------------------------------------------------------
-   Skip link (visible only on keyboard focus)
-   -------------------------------------------------------------------------- */
 
 .skip-link {
   position: fixed;
