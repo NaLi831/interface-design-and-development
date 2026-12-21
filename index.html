@@ -1,0 +1,2195 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<meta name="theme-color" content="#2B2B2B" />
+		<meta
+			name="description"
+			content="NFT Marketplace — discover, collect and sell digital art from more than 20k NFT artists."
+		/>
+		<title>NFT Marketplace — Discover, Collect &amp; Sell NFTs</title>
+
+		<link
+			rel="icon"
+			type="image/svg+xml"
+			href="accets/img/Homepage/site/logo-small.svg"
+		/>
+
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Work+Sans:wght@400;500;600;700&display=swap"
+			rel="stylesheet"
+		/>
+
+		<script src="https://cdn.tailwindcss.com"></script>
+		<script src="tailwind.config.js"></script>
+		<link rel="stylesheet" href="css/styles.css" />
+	</head>
+
+	<body class="bg-ink font-sans text-white antialiased">
+		<a class="skip-link" href="#main-content">Skip to content</a>
+
+		<header class="sticky top-0 z-50 bg-ink">
+			<div
+				class="flex h-[54px] items-center justify-between px-[30px] md:px-[50px] lg:h-[100px] lg:px-[50px]"
+			>
+				<a
+					href="index.html"
+					class="inline-flex shrink-0 items-center rounded-lg"
+					aria-label="NFT Marketplace — home"
+				>
+					<img
+						src="accets/img/Homepage/site/logo.svg"
+						alt="NFT Marketplace"
+						width="243"
+						height="32"
+						class="hidden h-8 w-auto lg:block"
+					/>
+					<img
+						src="accets/img/Homepage/site/logo-small.svg"
+						alt="NFT Marketplace"
+						width="183"
+						height="24"
+						class="h-6 w-auto lg:hidden"
+					/>
+				</a>
+
+				<!-- Desktop nav -->
+				<nav
+					class="hidden items-center justify-end gap-[10px] lg:flex"
+					aria-label="Main navigation"
+				>
+					<a
+						href="Marketplace.html"
+						class="nav-link flex h-[46px] items-center justify-center rounded-[20px] px-[20px] text-center text-[16px] font-semibold leading-[1.4] text-white"
+					>
+						Marketplace
+					</a>
+					<a
+						href="Rankings.html"
+						class="nav-link flex h-[46px] items-center justify-center rounded-[20px] px-[20px] text-center text-[16px] font-semibold leading-[1.4] text-white"
+					>
+						Rankings
+					</a>
+					<a
+						href="ConnectWallet.html"
+						class="nav-link flex h-[46px] items-center justify-center rounded-[20px] px-[20px] text-center text-[16px] font-semibold leading-[1.4] text-white"
+					>
+						Connect a wallet
+					</a>
+					<a
+						href="CreateAccount.html"
+						class="inline-flex h-[60px] items-center justify-center gap-[12px] rounded-[20px] bg-primary px-[30px] text-center text-[16px] font-semibold leading-[1.4] text-white hover:bg-primary-dark"
+					>
+						<img
+							src="accets/img/Homepage/site/icon-user.svg"
+							alt=""
+							width="20"
+							height="20"
+							class="h-5 w-5"
+						/>
+						<span>Sign Up</span>
+					</a>
+				</nav>
+
+				<!-- Mobile / tablet nav -->
+				<details class="mobile-nav lg:hidden">
+					<summary
+						class="flex h-[40px] w-[40px] cursor-pointer list-none items-center justify-center rounded-xl text-white hover:bg-white/10"
+						aria-label="Open navigation menu"
+					>
+						<img
+							src="accets/img/Homepage/site/icon-menu.svg"
+							alt=""
+							width="24"
+							height="24"
+							class="h-6 w-6"
+						/>
+					</summary>
+
+					<nav
+						class="absolute right-[15px] top-[52px] w-[calc(100vw-30px)] max-w-[360px] rounded-[20px] border border-white/5 bg-surface p-[20px] shadow-menu"
+						aria-label="Mobile navigation"
+					>
+						<div class="flex flex-col gap-[4px]">
+							<a href="Marketplace.html" class="mobile-menu-link"
+								>Marketplace</a
+							>
+							<a href="Rankings.html" class="mobile-menu-link"
+								>Rankings</a
+							>
+							<a
+								href="ConnectWallet.html"
+								class="mobile-menu-link"
+								>Connect a wallet</a
+							>
+							<a
+								href="CreateAccount.html"
+								class="mt-[12px] inline-flex h-[52px] w-full items-center justify-center gap-[12px] rounded-[20px] bg-primary px-[30px] text-[16px] font-semibold leading-[1.4] text-white hover:bg-primary-dark"
+							>
+								<img
+									src="accets/img/Homepage/site/icon-user.svg"
+									alt=""
+									width="20"
+									height="20"
+									class="h-5 w-5"
+								/>
+								<span>Sign Up</span>
+							</a>
+						</div>
+					</nav>
+				</details>
+			</div>
+		</header>
+
+		<main id="main-content">
+			<section
+				class="bg-ink pb-[60px] pt-[40px] md:pb-[64px] md:pt-[56px] lg:pb-[96px] lg:pt-[80px]"
+				aria-labelledby="hero-title"
+			>
+				<div class="site-container">
+					<div
+						class="grid grid-cols-1 gap-x-[30px] gap-y-[30px] md:grid-cols-2 md:grid-rows-[auto_1fr]"
+					>
+						<div
+							class="flex flex-col gap-[20px] md:col-start-1 md:row-start-1"
+						>
+							<h1
+								id="hero-title"
+								class="hero-title text-[28px] font-semibold leading-[1.2] text-white md:text-[38px] md:leading-[1.2] lg:text-[67px] lg:leading-[1.1]"
+							>
+								Discover digital art &amp; Collect NFTs
+							</h1>
+							<p
+								class="max-w-[510px] text-[16px] font-normal leading-[1.6] text-white lg:text-[22px]"
+							>
+								NFT marketplace UI created with Anima for Figma.
+								Collect, buy and sell art from more than 20k NFT
+								artists.
+							</p>
+						</div>
+
+						<a
+							href="#"
+							class="flex flex-col overflow-hidden rounded-[20px] bg-surface md:col-start-2 md:row-span-2 md:row-start-1"
+							aria-label="Space Walking — NFT by Animakid"
+						>
+							<div
+								class="aspect-[510/401] w-full overflow-hidden rounded-t-[20px]"
+							>
+								<img
+									src="accets/img/Homepage/site/hero-space-walking.png"
+									alt="An astronaut walking across a planet towards a glowing sphere"
+									width="1024"
+									height="1024"
+									fetchpriority="high"
+									class="h-full w-full object-cover"
+								/>
+							</div>
+
+							<div
+								class="flex h-[109px] w-full flex-col items-start justify-center gap-[10px] rounded-b-[20px] p-[20px]"
+							>
+								<p
+									class="w-full text-[22px] font-semibold leading-[1.4] text-white"
+								>
+									Space Walking
+								</p>
+								<div class="flex items-center gap-[12px]">
+									<img
+										src="accets/img/Homepage/site/avatar-animakid.png"
+										alt=""
+										width="24"
+										height="24"
+										class="h-6 w-6 rounded-full object-cover"
+									/>
+									<span
+										class="text-[16px] font-normal leading-[1.4] text-white"
+									>
+										Animakid
+									</span>
+								</div>
+							</div>
+						</a>
+
+						<div
+							class="flex flex-col items-stretch gap-[30px] md:col-start-1 md:row-start-2 md:items-start"
+						>
+							<a
+								href="#marketplace"
+								class="btn btn-primary w-full md:w-auto"
+							>
+								<img
+									src="accets/img/Homepage/site/icon-rocket.svg"
+									alt=""
+									width="20"
+									height="20"
+									class="h-5 w-5"
+								/>
+								<span>Get Started</span>
+							</a>
+
+							<dl
+								class="grid w-full grid-cols-3 gap-[15px] md:gap-[30px]"
+							>
+								<div>
+									<dd
+										class="font-mono text-[20px] font-bold leading-[1.4] text-white md:text-[24px] lg:text-[28px]"
+									>
+										240k+
+									</dd>
+									<dt
+										class="mt-[2px] text-[14px] font-normal leading-[1.6] text-white md:text-[16px] lg:text-[24px]"
+									>
+										Total Sale
+									</dt>
+								</div>
+								<div>
+									<dd
+										class="font-mono text-[20px] font-bold leading-[1.4] text-white md:text-[24px] lg:text-[28px]"
+									>
+										100k+
+									</dd>
+									<dt
+										class="mt-[2px] text-[14px] font-normal leading-[1.6] text-white md:text-[16px] lg:text-[24px]"
+									>
+										Auctions
+									</dt>
+								</div>
+								<div>
+									<dd
+										class="font-mono text-[20px] font-bold leading-[1.4] text-white md:text-[24px] lg:text-[28px]"
+									>
+										240k+
+									</dd>
+									<dt
+										class="mt-[2px] text-[14px] font-normal leading-[1.6] text-white md:text-[16px] lg:text-[24px]"
+									>
+										Artists
+									</dt>
+								</div>
+							</dl>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section
+				id="trending"
+				class="section-space bg-ink"
+				aria-labelledby="trending-title"
+			>
+				<div
+					class="site-container flex flex-col gap-[30px] lg:gap-[60px]"
+				>
+					<div class="flex flex-col items-start gap-[10px]">
+						<h2
+							id="trending-title"
+							class="section-title text-[28px] font-semibold leading-[1.2] text-white md:text-[32px] lg:text-[38px]"
+						>
+							Trending Collection
+						</h2>
+						<p
+							class="text-[16px] font-normal leading-[1.6] text-white md:text-[16px] lg:text-[22px]"
+						>
+							Checkout our weekly updated trending collection.
+						</p>
+					</div>
+
+					<div
+						class="scroll-row -mx-[30px] flex snap-x snap-mandatory gap-[30px] overflow-x-auto px-[30px] pb-[4px] md:mx-0 md:px-0 md:pb-0 lg:overflow-visible"
+						role="list"
+						aria-label="Trending collections"
+					>
+						<article
+							role="listitem"
+							class="flex w-full min-w-full shrink-0 snap-start flex-col gap-[15px] rounded-[20px] md:w-[330px] md:min-w-[330px] lg:w-auto lg:min-w-0 lg:flex-1"
+						>
+							<a
+								href="#"
+								class="flex flex-col gap-[15px] rounded-[20px]"
+								aria-label="Open DSGN Animals collection"
+							>
+								<div
+									class="aspect-square w-full overflow-hidden rounded-[20px] bg-surface"
+								>
+									<img
+										src="accets/img/Homepage/site/trend-dsgn-primary.png"
+										alt="Colorful dog wearing glasses, the cover of the DSGN Animals collection"
+										width="1024"
+										height="1024"
+										loading="lazy"
+										class="h-full w-full object-cover"
+									/>
+								</div>
+								<div class="flex gap-[15px]">
+									<div
+										class="aspect-square min-w-0 flex-1 overflow-hidden rounded-[20px] bg-surface"
+									>
+										<img
+											src="accets/img/Homepage/site/trend-dsgn-1.png"
+											alt=""
+											width="1024"
+											height="1024"
+											loading="lazy"
+											class="h-full w-full object-cover"
+										/>
+									</div>
+									<div
+										class="aspect-square min-w-0 flex-1 overflow-hidden rounded-[20px] bg-surface"
+									>
+										<img
+											src="accets/img/Homepage/site/trend-dsgn-2.png"
+											alt=""
+											width="1024"
+											height="1024"
+											loading="lazy"
+											class="h-full w-full object-cover"
+										/>
+									</div>
+									<div
+										class="flex aspect-square min-w-0 flex-1 items-center justify-center rounded-[20px] bg-primary px-[8px] text-center font-mono text-[18px] font-bold leading-[1.6] text-white lg:text-[22px]"
+									>
+										1025+
+									</div>
+								</div>
+							</a>
+
+							<div class="flex flex-col gap-[10px]">
+								<h3
+									class="text-[18px] font-semibold leading-[1.4] text-white lg:text-[22px]"
+								>
+									<a
+										href="#"
+										class="rounded hover:text-primary"
+									>
+										DSGN Animals
+									</a>
+								</h3>
+								<a
+									href="#"
+									class="flex w-fit items-center gap-[12px] rounded-full"
+									aria-label="MrFox — artist profile"
+								>
+									<img
+										src="accets/img/Homepage/site/avatar-mrfox.png"
+										alt=""
+										width="24"
+										height="24"
+										loading="lazy"
+										class="h-6 w-6 rounded-full object-cover"
+									/>
+									<span
+										class="text-[14px] font-normal leading-[1.4] text-white lg:text-[16px]"
+									>
+										MrFox
+									</span>
+								</a>
+							</div>
+						</article>
+
+						<article
+							role="listitem"
+							class="flex w-full min-w-full shrink-0 snap-start flex-col gap-[15px] rounded-[20px] md:w-[330px] md:min-w-[330px] lg:w-auto lg:min-w-0 lg:flex-1"
+						>
+							<a
+								href="#"
+								class="flex flex-col gap-[15px] rounded-[20px]"
+								aria-label="Open Magic Mushrooms collection"
+							>
+								<div
+									class="aspect-square w-full overflow-hidden rounded-[20px] bg-surface"
+								>
+									<img
+										src="accets/img/Homepage/site/trend-magic-primary.png"
+										alt="Neon-colored mushrooms, the cover of the Magic Mushrooms collection"
+										width="1024"
+										height="1024"
+										loading="lazy"
+										class="h-full w-full object-cover"
+									/>
+								</div>
+								<div class="flex gap-[15px]">
+									<div
+										class="aspect-square min-w-0 flex-1 overflow-hidden rounded-[20px] bg-surface"
+									>
+										<img
+											src="accets/img/Homepage/site/trend-magic-1.png"
+											alt=""
+											width="1024"
+											height="1024"
+											loading="lazy"
+											class="h-full w-full object-cover"
+										/>
+									</div>
+									<div
+										class="aspect-square min-w-0 flex-1 overflow-hidden rounded-[20px] bg-surface"
+									>
+										<img
+											src="accets/img/Homepage/site/trend-magic-2.png"
+											alt=""
+											width="1024"
+											height="1024"
+											loading="lazy"
+											class="h-full w-full object-cover"
+										/>
+									</div>
+									<div
+										class="flex aspect-square min-w-0 flex-1 items-center justify-center rounded-[20px] bg-primary px-[8px] text-center font-mono text-[18px] font-bold leading-[1.6] text-white lg:text-[22px]"
+									>
+										<span class="lg:hidden">6+</span>
+										<span class="hidden lg:inline"
+											>1025+</span
+										>
+									</div>
+								</div>
+							</a>
+
+							<div class="flex flex-col gap-[10px]">
+								<h3
+									class="text-[18px] font-semibold leading-[1.4] text-white lg:text-[22px]"
+								>
+									<a
+										href="#"
+										class="rounded hover:text-primary"
+									>
+										Magic Mushrooms
+									</a>
+								</h3>
+								<a
+									href="#"
+									class="flex w-fit items-center gap-[12px] rounded-full"
+									aria-label="Shroomie — artist profile"
+								>
+									<img
+										src="accets/img/Homepage/site/avatar-shroomie.png"
+										alt=""
+										width="24"
+										height="24"
+										loading="lazy"
+										class="h-6 w-6 rounded-full object-cover"
+									/>
+									<span
+										class="text-[14px] font-normal leading-[1.4] text-white lg:text-[16px]"
+									>
+										Shroomie
+									</span>
+								</a>
+							</div>
+						</article>
+
+						<article
+							role="listitem"
+							class="flex w-full min-w-full shrink-0 snap-start flex-col gap-[15px] rounded-[20px] md:w-[330px] md:min-w-[330px] lg:w-auto lg:min-w-0 lg:flex-1"
+						>
+							<a
+								href="#"
+								class="flex flex-col gap-[15px] rounded-[20px]"
+								aria-label="Open Disco Machines collection"
+							>
+								<div
+									class="aspect-square w-full overflow-hidden rounded-[20px] bg-surface"
+								>
+									<img
+										src="accets/img/Homepage/site/trend-disco-primary.png"
+										alt="Retro robot on a bright gradient background, the cover of the Disco Machines collection"
+										width="1024"
+										height="1024"
+										loading="lazy"
+										class="h-full w-full object-cover"
+									/>
+								</div>
+								<div class="flex gap-[15px]">
+									<div
+										class="aspect-square min-w-0 flex-1 overflow-hidden rounded-[20px] bg-surface"
+									>
+										<img
+											src="accets/img/Homepage/site/trend-disco-1.png"
+											alt=""
+											width="1024"
+											height="1024"
+											loading="lazy"
+											class="h-full w-full object-cover"
+										/>
+									</div>
+									<div
+										class="aspect-square min-w-0 flex-1 overflow-hidden rounded-[20px] bg-surface"
+									>
+										<img
+											src="accets/img/Homepage/site/trend-disco-2.png"
+											alt=""
+											width="1024"
+											height="1024"
+											loading="lazy"
+											class="h-full w-full object-cover"
+										/>
+									</div>
+									<div
+										class="flex aspect-square min-w-0 flex-1 items-center justify-center rounded-[20px] bg-primary px-[8px] text-center font-mono text-[18px] font-bold leading-[1.6] text-white lg:text-[22px]"
+									>
+										1025+
+									</div>
+								</div>
+							</a>
+
+							<div class="flex flex-col gap-[10px]">
+								<h3
+									class="text-[18px] font-semibold leading-[1.4] text-white lg:text-[22px]"
+								>
+									<a
+										href="#"
+										class="rounded hover:text-primary"
+									>
+										Disco Machines
+									</a>
+								</h3>
+								<a
+									href="#"
+									class="flex w-fit items-center gap-[12px] rounded-full"
+									aria-label="BeKind2Robots — artist profile"
+								>
+									<img
+										src="accets/img/Homepage/site/avatar-bekind2robots.png"
+										alt=""
+										width="24"
+										height="24"
+										loading="lazy"
+										class="h-6 w-6 rounded-full object-cover"
+									/>
+									<span
+										class="text-[14px] font-normal leading-[1.4] text-white lg:text-[16px]"
+									>
+										BeKind2Robots
+									</span>
+								</a>
+							</div>
+						</article>
+					</div>
+				</div>
+			</section>
+
+			<section
+				id="creators"
+				class="section-space bg-ink"
+				aria-labelledby="creators-title"
+			>
+				<div class="site-container">
+					<div
+						class="flex flex-col gap-[30px] md:grid md:grid-cols-[minmax(0,1fr)_auto] md:items-center md:gap-x-[30px] md:gap-y-[30px] lg:items-end lg:gap-x-[100px] lg:gap-y-[60px]"
+					>
+						<div class="flex flex-col gap-[10px]">
+							<h2
+								id="creators-title"
+								class="section-title text-[28px] font-semibold leading-[1.2] text-white md:text-[32px] lg:text-[38px]"
+							>
+								Top Creators
+							</h2>
+							<p
+								class="max-w-[703px] text-[16px] font-normal leading-[1.6] text-white md:max-w-[360px] lg:max-w-[703px] lg:text-[22px]"
+							>
+								Checkout Top Rated Creators on the NFT
+								Marketplace
+							</p>
+						</div>
+
+						<a
+							href="#"
+							class="btn btn-outline order-4 w-full px-0 md:order-none md:col-start-2 md:row-start-1 md:w-auto md:px-[30px] lg:px-[50px]"
+						>
+							<img
+								src="accets/img/Homepage/site/icon-rocket-outline.svg"
+								alt=""
+								width="20"
+								height="20"
+								class="h-5 w-5"
+							/>
+							<span>View Rankings</span>
+						</a>
+
+						<div
+							class="order-3 grid grid-cols-1 gap-[15px] md:order-none md:col-span-2 md:row-start-2 md:grid-cols-2 md:gap-[20px] lg:grid-cols-4 lg:gap-[30px]"
+						>
+							<a
+								href="#"
+								class="relative flex items-center gap-[20px] rounded-[20px] bg-surface p-[16px] pl-[20px] lg:flex-col lg:gap-[20px] lg:p-[20px]"
+							>
+								<span
+									class="absolute left-[12px] top-[15px] z-10 flex h-[26px] w-[26px] items-center justify-center rounded-full bg-ink font-mono text-[12px] leading-none text-muted lg:left-[20px] lg:top-[18px] lg:h-[30px] lg:w-[30px] lg:text-[16px]"
+									aria-hidden="true"
+									>1</span
+								>
+								<img
+									src="accets/img/Homepage/site/creator-keepitreal.png"
+									alt=""
+									width="120"
+									height="120"
+									loading="lazy"
+									class="h-[64px] w-[64px] shrink-0 rounded-full object-cover lg:h-[120px] lg:w-[120px]"
+								/>
+								<div
+									class="flex min-w-0 flex-1 flex-col gap-[5px] lg:items-center lg:text-center"
+								>
+									<h3
+										class="w-full truncate text-[16px] font-semibold leading-[1.4] text-white lg:text-[22px]"
+									>
+										Keepitreal
+									</h3>
+									<p
+										class="flex items-center gap-[5px] text-[12px] leading-[1.4] lg:justify-center lg:gap-[10px] lg:text-[16px]"
+									>
+										<span class="shrink-0 text-muted"
+											>Total Sales:</span
+										>
+										<span
+											class="shrink-0 font-mono text-white"
+											>34.53 ETH</span
+										>
+									</p>
+								</div>
+							</a>
+
+							<a
+								href="#"
+								class="relative flex items-center gap-[20px] rounded-[20px] bg-surface p-[16px] pl-[20px] lg:flex-col lg:gap-[20px] lg:p-[20px]"
+							>
+								<span
+									class="absolute left-[12px] top-[15px] z-10 flex h-[26px] w-[26px] items-center justify-center rounded-full bg-ink font-mono text-[12px] leading-none text-muted lg:left-[20px] lg:top-[18px] lg:h-[30px] lg:w-[30px] lg:text-[16px]"
+									aria-hidden="true"
+									>2</span
+								>
+								<img
+									src="accets/img/Homepage/site/creator-digilab.png"
+									alt=""
+									width="120"
+									height="120"
+									loading="lazy"
+									class="h-[64px] w-[64px] shrink-0 rounded-full object-cover lg:h-[120px] lg:w-[120px]"
+								/>
+								<div
+									class="flex min-w-0 flex-1 flex-col gap-[5px] lg:items-center lg:text-center"
+								>
+									<h3
+										class="w-full truncate text-[16px] font-semibold leading-[1.4] text-white lg:text-[22px]"
+									>
+										DigiLab
+									</h3>
+									<p
+										class="flex items-center gap-[5px] text-[12px] leading-[1.4] lg:justify-center lg:gap-[10px] lg:text-[16px]"
+									>
+										<span class="shrink-0 text-muted"
+											>Total Sales:</span
+										>
+										<span
+											class="shrink-0 font-mono text-white"
+											><span class="lg:hidden"
+												>32.13 ETH</span
+											><span class="hidden lg:inline"
+												>34.53 ETH</span
+											></span
+										>
+									</p>
+								</div>
+							</a>
+
+							<a
+								href="#"
+								class="relative flex items-center gap-[20px] rounded-[20px] bg-surface p-[16px] pl-[20px] lg:flex-col lg:gap-[20px] lg:p-[20px]"
+							>
+								<span
+									class="absolute left-[12px] top-[15px] z-10 flex h-[26px] w-[26px] items-center justify-center rounded-full bg-ink font-mono text-[12px] leading-none text-muted lg:left-[20px] lg:top-[18px] lg:h-[30px] lg:w-[30px] lg:text-[16px]"
+									aria-hidden="true"
+									>3</span
+								>
+								<img
+									src="accets/img/Homepage/site/creator-gravityone.png"
+									alt=""
+									width="120"
+									height="120"
+									loading="lazy"
+									class="h-[64px] w-[64px] shrink-0 rounded-full object-cover lg:h-[120px] lg:w-[120px]"
+								/>
+								<div
+									class="flex min-w-0 flex-1 flex-col gap-[5px] lg:items-center lg:text-center"
+								>
+									<h3
+										class="w-full truncate text-[16px] font-semibold leading-[1.4] text-white lg:text-[22px]"
+									>
+										GravityOne
+									</h3>
+									<p
+										class="flex items-center gap-[5px] text-[12px] leading-[1.4] lg:justify-center lg:gap-[10px] lg:text-[16px]"
+									>
+										<span class="shrink-0 text-muted"
+											>Total Sales:</span
+										>
+										<span
+											class="shrink-0 font-mono text-white"
+											><span class="lg:hidden"
+												>28.93 ETH</span
+											><span class="hidden lg:inline"
+												>34.53 ETH</span
+											></span
+										>
+									</p>
+								</div>
+							</a>
+
+							<a
+								href="#"
+								class="relative flex items-center gap-[20px] rounded-[20px] bg-surface p-[16px] pl-[20px] lg:flex-col lg:gap-[20px] lg:p-[20px]"
+							>
+								<span
+									class="absolute left-[12px] top-[15px] z-10 flex h-[26px] w-[26px] items-center justify-center rounded-full bg-ink font-mono text-[12px] leading-none text-muted lg:left-[20px] lg:top-[18px] lg:h-[30px] lg:w-[30px] lg:text-[16px]"
+									aria-hidden="true"
+									>4</span
+								>
+								<img
+									src="accets/img/Homepage/site/creator-juanie.png"
+									alt=""
+									width="120"
+									height="120"
+									loading="lazy"
+									class="h-[64px] w-[64px] shrink-0 rounded-full object-cover lg:h-[120px] lg:w-[120px]"
+								/>
+								<div
+									class="flex min-w-0 flex-1 flex-col gap-[5px] lg:items-center lg:text-center"
+								>
+									<h3
+										class="w-full truncate text-[16px] font-semibold leading-[1.4] text-white lg:text-[22px]"
+									>
+										Juanie
+									</h3>
+									<p
+										class="flex items-center gap-[5px] text-[12px] leading-[1.4] lg:justify-center lg:gap-[10px] lg:text-[16px]"
+									>
+										<span class="shrink-0 text-muted"
+											>Total Sales:</span
+										>
+										<span
+											class="shrink-0 font-mono text-white"
+											><span class="lg:hidden"
+												>26.30 ETH</span
+											><span class="hidden lg:inline"
+												>34.53 ETH</span
+											></span
+										>
+									</p>
+								</div>
+							</a>
+
+							<a
+								href="#"
+								class="relative flex items-center gap-[20px] rounded-[20px] bg-surface p-[16px] pl-[20px] lg:flex-col lg:gap-[20px] lg:p-[20px]"
+							>
+								<span
+									class="absolute left-[12px] top-[15px] z-10 flex h-[26px] w-[26px] items-center justify-center rounded-full bg-ink font-mono text-[12px] leading-none text-muted lg:left-[20px] lg:top-[18px] lg:h-[30px] lg:w-[30px] lg:text-[16px]"
+									aria-hidden="true"
+									>5</span
+								>
+								<img
+									src="accets/img/Homepage/site/creator-bluewhale.png"
+									alt=""
+									width="120"
+									height="120"
+									loading="lazy"
+									class="h-[64px] w-[64px] shrink-0 rounded-full object-cover lg:h-[120px] lg:w-[120px]"
+								/>
+								<div
+									class="flex min-w-0 flex-1 flex-col gap-[5px] lg:items-center lg:text-center"
+								>
+									<h3
+										class="w-full truncate text-[16px] font-semibold leading-[1.4] text-white lg:text-[22px]"
+									>
+										BlueWhale
+									</h3>
+									<p
+										class="flex items-center gap-[5px] text-[12px] leading-[1.4] lg:justify-center lg:gap-[10px] lg:text-[16px]"
+									>
+										<span class="shrink-0 text-muted"
+											>Total Sales:</span
+										>
+										<span
+											class="shrink-0 font-mono text-white"
+											><span class="lg:hidden"
+												>22.22 ETH</span
+											><span class="hidden lg:inline"
+												>34.53 ETH</span
+											></span
+										>
+									</p>
+								</div>
+							</a>
+
+							<a
+								href="#"
+								class="relative hidden items-center gap-[20px] rounded-[20px] bg-surface p-[16px] pl-[20px] md:flex lg:flex-col lg:gap-[20px] lg:p-[20px]"
+							>
+								<span
+									class="absolute left-[12px] top-[15px] z-10 flex h-[26px] w-[26px] items-center justify-center rounded-full bg-ink font-mono text-[12px] leading-none text-muted lg:left-[20px] lg:top-[18px] lg:h-[30px] lg:w-[30px] lg:text-[16px]"
+									aria-hidden="true"
+									>6</span
+								>
+								<img
+									src="accets/img/Homepage/site/avatar-mrfox.png"
+									alt=""
+									width="120"
+									height="120"
+									loading="lazy"
+									class="h-[64px] w-[64px] shrink-0 rounded-full object-cover lg:h-[120px] lg:w-[120px]"
+								/>
+								<div
+									class="flex min-w-0 flex-1 flex-col gap-[5px] lg:items-center lg:text-center"
+								>
+									<h3
+										class="w-full truncate text-[16px] font-semibold leading-[1.4] text-white lg:text-[22px]"
+									>
+										Mr Fox
+									</h3>
+									<p
+										class="flex items-center gap-[5px] text-[12px] leading-[1.4] lg:justify-center lg:gap-[10px] lg:text-[16px]"
+									>
+										<span class="shrink-0 text-muted"
+											>Total Sales:</span
+										>
+										<span
+											class="shrink-0 font-mono text-white"
+											><span class="lg:hidden"
+												>19.28 ETH</span
+											><span class="hidden lg:inline"
+												>34.53 ETH</span
+											></span
+										>
+									</p>
+								</div>
+							</a>
+
+							<a
+								href="#"
+								class="relative hidden items-center gap-[16px] rounded-[20px] bg-surface p-[16px] pl-[20px] lg:flex lg:flex-col lg:gap-[20px] lg:p-[20px]"
+							>
+								<span
+									class="absolute left-[12px] top-[15px] z-10 flex h-[26px] w-[26px] items-center justify-center rounded-full bg-ink font-mono text-[12px] leading-none text-muted lg:left-[20px] lg:top-[18px] lg:h-[30px] lg:w-[30px] lg:text-[16px]"
+									aria-hidden="true"
+									>7</span
+								>
+								<img
+									src="accets/img/Homepage/site/avatar-shroomie.png"
+									alt=""
+									width="120"
+									height="120"
+									loading="lazy"
+									class="h-[64px] w-[64px] shrink-0 rounded-full object-cover lg:h-[120px] lg:w-[120px]"
+								/>
+								<div
+									class="flex min-w-0 flex-1 flex-col gap-[5px] lg:items-center lg:text-center"
+								>
+									<h3
+										class="w-full truncate text-[16px] font-semibold leading-[1.4] text-white lg:text-[22px]"
+									>
+										Shroomie
+									</h3>
+									<p
+										class="flex items-center gap-[5px] text-[12px] leading-[1.4] lg:justify-center lg:gap-[10px] lg:text-[16px]"
+									>
+										<span class="shrink-0 text-muted"
+											>Total Sales:</span
+										>
+										<span
+											class="shrink-0 font-mono text-white"
+											>34.53 ETH</span
+										>
+									</p>
+								</div>
+							</a>
+
+							<a
+								href="#"
+								class="relative hidden items-center gap-[16px] rounded-[20px] bg-surface p-[16px] pl-[20px] lg:flex lg:flex-col lg:gap-[20px] lg:p-[20px]"
+							>
+								<span
+									class="absolute left-[12px] top-[15px] z-10 flex h-[26px] w-[26px] items-center justify-center rounded-full bg-ink font-mono text-[12px] leading-none text-muted lg:left-[20px] lg:top-[18px] lg:h-[30px] lg:w-[30px] lg:text-[16px]"
+									aria-hidden="true"
+									>8</span
+								>
+								<img
+									src="accets/img/Homepage/site/creator-robotica.png"
+									alt=""
+									width="120"
+									height="120"
+									loading="lazy"
+									class="h-[64px] w-[64px] shrink-0 rounded-full object-cover lg:h-[120px] lg:w-[120px]"
+								/>
+								<div
+									class="flex min-w-0 flex-1 flex-col gap-[5px] lg:items-center lg:text-center"
+								>
+									<h3
+										class="w-full truncate text-[16px] font-semibold leading-[1.4] text-white lg:text-[22px]"
+									>
+										Robotica
+									</h3>
+									<p
+										class="flex items-center gap-[5px] text-[12px] leading-[1.4] lg:justify-center lg:gap-[10px] lg:text-[16px]"
+									>
+										<span class="shrink-0 text-muted"
+											>Total Sales:</span
+										>
+										<span
+											class="shrink-0 font-mono text-white"
+											>34.53 ETH</span
+										>
+									</p>
+								</div>
+							</a>
+
+							<a
+								href="#"
+								class="relative hidden items-center gap-[16px] rounded-[20px] bg-surface p-[16px] pl-[20px] lg:flex lg:flex-col lg:gap-[20px] lg:p-[20px]"
+							>
+								<span
+									class="absolute left-[12px] top-[15px] z-10 flex h-[26px] w-[26px] items-center justify-center rounded-full bg-ink font-mono text-[12px] leading-none text-muted lg:left-[20px] lg:top-[18px] lg:h-[30px] lg:w-[30px] lg:text-[16px]"
+									aria-hidden="true"
+									>9</span
+								>
+								<img
+									src="accets/img/Homepage/site/creator-rustyrobot.png"
+									alt=""
+									width="120"
+									height="120"
+									loading="lazy"
+									class="h-[64px] w-[64px] shrink-0 rounded-full object-cover lg:h-[120px] lg:w-[120px]"
+								/>
+								<div
+									class="flex min-w-0 flex-1 flex-col gap-[5px] lg:items-center lg:text-center"
+								>
+									<h3
+										class="w-full truncate text-[16px] font-semibold leading-[1.4] text-white lg:text-[22px]"
+									>
+										RustyRobot
+									</h3>
+									<p
+										class="flex items-center gap-[5px] text-[12px] leading-[1.4] lg:justify-center lg:gap-[10px] lg:text-[16px]"
+									>
+										<span class="shrink-0 text-muted"
+											>Total Sales:</span
+										>
+										<span
+											class="shrink-0 font-mono text-white"
+											>34.53 ETH</span
+										>
+									</p>
+								</div>
+							</a>
+
+							<a
+								href="#"
+								class="relative hidden items-center gap-[16px] rounded-[20px] bg-surface p-[16px] pl-[20px] lg:flex lg:flex-col lg:gap-[20px] lg:p-[20px]"
+							>
+								<span
+									class="absolute left-[12px] top-[15px] z-10 flex h-[26px] w-[26px] items-center justify-center rounded-full bg-ink font-mono text-[12px] leading-none text-muted lg:left-[20px] lg:top-[18px] lg:h-[30px] lg:w-[30px] lg:text-[16px]"
+									aria-hidden="true"
+									>10</span
+								>
+								<img
+									src="accets/img/Homepage/site/avatar-animakid.png"
+									alt=""
+									width="120"
+									height="120"
+									loading="lazy"
+									class="h-[64px] w-[64px] shrink-0 rounded-full object-cover lg:h-[120px] lg:w-[120px]"
+								/>
+								<div
+									class="flex min-w-0 flex-1 flex-col gap-[5px] lg:items-center lg:text-center"
+								>
+									<h3
+										class="w-full truncate text-[16px] font-semibold leading-[1.4] text-white lg:text-[22px]"
+									>
+										Animakid
+									</h3>
+									<p
+										class="flex items-center gap-[5px] text-[12px] leading-[1.4] lg:justify-center lg:gap-[10px] lg:text-[16px]"
+									>
+										<span class="shrink-0 text-muted"
+											>Total Sales:</span
+										>
+										<span
+											class="shrink-0 font-mono text-white"
+											>34.53 ETH</span
+										>
+									</p>
+								</div>
+							</a>
+
+							<a
+								href="#"
+								class="relative hidden items-center gap-[16px] rounded-[20px] bg-surface p-[16px] pl-[20px] lg:flex lg:flex-col lg:gap-[20px] lg:p-[20px]"
+							>
+								<span
+									class="absolute left-[12px] top-[15px] z-10 flex h-[26px] w-[26px] items-center justify-center rounded-full bg-ink font-mono text-[12px] leading-none text-muted lg:left-[20px] lg:top-[18px] lg:h-[30px] lg:w-[30px] lg:text-[16px]"
+									aria-hidden="true"
+									>11</span
+								>
+								<img
+									src="accets/img/Homepage/site/creator-dotgu.png"
+									alt=""
+									width="120"
+									height="120"
+									loading="lazy"
+									class="h-[64px] w-[64px] shrink-0 rounded-full object-cover lg:h-[120px] lg:w-[120px]"
+								/>
+								<div
+									class="flex min-w-0 flex-1 flex-col gap-[5px] lg:items-center lg:text-center"
+								>
+									<h3
+										class="w-full truncate text-[16px] font-semibold leading-[1.4] text-white lg:text-[22px]"
+									>
+										Dotgu
+									</h3>
+									<p
+										class="flex items-center gap-[5px] text-[12px] leading-[1.4] lg:justify-center lg:gap-[10px] lg:text-[16px]"
+									>
+										<span class="shrink-0 text-muted"
+											>Total Sales:</span
+										>
+										<span
+											class="shrink-0 font-mono text-white"
+											>34.53 ETH</span
+										>
+									</p>
+								</div>
+							</a>
+
+							<a
+								href="#"
+								class="relative hidden items-center gap-[16px] rounded-[20px] bg-surface p-[16px] pl-[20px] lg:flex lg:flex-col lg:gap-[20px] lg:p-[20px]"
+							>
+								<span
+									class="absolute left-[12px] top-[15px] z-10 flex h-[26px] w-[26px] items-center justify-center rounded-full bg-ink font-mono text-[12px] leading-none text-muted lg:left-[20px] lg:top-[18px] lg:h-[30px] lg:w-[30px] lg:text-[16px]"
+									aria-hidden="true"
+									>12</span
+								>
+								<img
+									src="accets/img/Homepage/site/creator-ghiblier.png"
+									alt=""
+									width="120"
+									height="120"
+									loading="lazy"
+									class="h-[64px] w-[64px] shrink-0 rounded-full object-cover lg:h-[120px] lg:w-[120px]"
+								/>
+								<div
+									class="flex min-w-0 flex-1 flex-col gap-[5px] lg:items-center lg:text-center"
+								>
+									<h3
+										class="w-full truncate text-[16px] font-semibold leading-[1.4] text-white lg:text-[22px]"
+									>
+										Ghiblier
+									</h3>
+									<p
+										class="flex items-center gap-[5px] text-[12px] leading-[1.4] lg:justify-center lg:gap-[10px] lg:text-[16px]"
+									>
+										<span class="shrink-0 text-muted"
+											>Total Sales:</span
+										>
+										<span
+											class="shrink-0 font-mono text-white"
+											>34.53 ETH</span
+										>
+									</p>
+								</div>
+							</a>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section
+				id="categories"
+				class="section-space bg-ink"
+				aria-labelledby="categories-title"
+			>
+				<div
+					class="site-container flex flex-col gap-[30px] lg:gap-[16px]"
+				>
+					<h2
+						id="categories-title"
+						class="section-title text-[28px] font-semibold leading-[1.2] text-white md:text-[32px] lg:text-[38px]"
+					>
+						Browse Categories
+					</h2>
+
+					<div
+						class="grid grid-cols-2 gap-[15px] md:grid-cols-4 md:gap-[30px]"
+					>
+						<a
+							href="#"
+							class="flex flex-col overflow-hidden rounded-[20px] bg-surface"
+							aria-label="Browse Art NFTs"
+						>
+							<div
+								class="aspect-square w-full overflow-hidden rounded-t-[20px] md:aspect-[150/127] lg:aspect-square"
+							>
+								<img
+									src="accets/img/Homepage/site/category-art.png"
+									alt="Paint brush icon over an abstract purple background"
+									width="240"
+									height="240"
+									loading="lazy"
+									class="h-full w-full object-cover"
+								/>
+							</div>
+							<div
+								class="flex items-center px-[15px] pb-[20px] pt-[15px] lg:px-[30px] lg:pb-[25px] lg:pt-[20px]"
+							>
+								<span
+									class="text-[14px] font-semibold leading-[1.4] text-white lg:text-[22px]"
+								>
+									Art
+								</span>
+							</div>
+						</a>
+
+						<a
+							href="#"
+							class="flex flex-col overflow-hidden rounded-[20px] bg-surface"
+							aria-label="Browse Collectibles NFTs"
+						>
+							<div
+								class="aspect-square w-full overflow-hidden rounded-t-[20px] md:aspect-[150/127] lg:aspect-square"
+							>
+								<img
+									src="accets/img/Homepage/site/category-collectibles.png"
+									alt="Swatches icon over a blurred portrait on a yellow background"
+									width="240"
+									height="240"
+									loading="lazy"
+									class="h-full w-full object-cover"
+								/>
+							</div>
+							<div
+								class="flex items-center px-[15px] pb-[20px] pt-[15px] lg:px-[30px] lg:pb-[25px] lg:pt-[20px]"
+							>
+								<span
+									class="text-[14px] font-semibold leading-[1.4] text-white lg:text-[22px]"
+								>
+									Collectibles
+								</span>
+							</div>
+						</a>
+
+						<a
+							href="#"
+							class="flex flex-col overflow-hidden rounded-[20px] bg-surface"
+							aria-label="Browse Music NFTs"
+						>
+							<div
+								class="aspect-square w-full overflow-hidden rounded-t-[20px] md:aspect-[150/127] lg:aspect-square"
+							>
+								<img
+									src="accets/img/Homepage/site/category-music.png"
+									alt="Music notes icon over a colorful blurred background"
+									width="240"
+									height="240"
+									loading="lazy"
+									class="h-full w-full object-cover"
+								/>
+							</div>
+							<div
+								class="flex items-center px-[15px] pb-[20px] pt-[15px] lg:px-[30px] lg:pb-[25px] lg:pt-[20px]"
+							>
+								<span
+									class="text-[14px] font-semibold leading-[1.4] text-white lg:text-[22px]"
+								>
+									Music
+								</span>
+							</div>
+						</a>
+
+						<a
+							href="#"
+							class="flex flex-col overflow-hidden rounded-[20px] bg-surface"
+							aria-label="Browse Photography NFTs"
+						>
+							<div
+								class="aspect-square w-full overflow-hidden rounded-t-[20px] md:aspect-[150/127] lg:aspect-square"
+							>
+								<img
+									src="accets/img/Homepage/site/category-photography.png"
+									alt="Camera icon over a blurred portrait on a light background"
+									width="240"
+									height="240"
+									loading="lazy"
+									class="h-full w-full object-cover"
+								/>
+							</div>
+							<div
+								class="flex items-center px-[15px] pb-[20px] pt-[15px] lg:px-[30px] lg:pb-[25px] lg:pt-[20px]"
+							>
+								<span
+									class="text-[14px] font-semibold leading-[1.4] text-white lg:text-[22px]"
+								>
+									Photography
+								</span>
+							</div>
+						</a>
+
+						<a
+							href="#"
+							class="flex flex-col overflow-hidden rounded-[20px] bg-surface"
+							aria-label="Browse Video NFTs"
+						>
+							<div
+								class="aspect-square w-full overflow-hidden rounded-t-[20px] md:aspect-[150/127] lg:aspect-square"
+							>
+								<img
+									src="accets/img/Homepage/site/category-video.png"
+									alt="Video camera icon over a blurred sunset landscape"
+									width="240"
+									height="240"
+									loading="lazy"
+									class="h-full w-full object-cover"
+								/>
+							</div>
+							<div
+								class="flex items-center px-[15px] pb-[20px] pt-[15px] lg:px-[30px] lg:pb-[25px] lg:pt-[20px]"
+							>
+								<span
+									class="text-[14px] font-semibold leading-[1.4] text-white lg:text-[22px]"
+								>
+									Video
+								</span>
+							</div>
+						</a>
+
+						<a
+							href="#"
+							class="flex flex-col overflow-hidden rounded-[20px] bg-surface"
+							aria-label="Browse Utility NFTs"
+						>
+							<div
+								class="aspect-square w-full overflow-hidden rounded-t-[20px] md:aspect-[150/127] lg:aspect-square"
+							>
+								<img
+									src="accets/img/Homepage/site/category-utility.png"
+									alt="Magic wand icon over a warm coral background"
+									width="240"
+									height="240"
+									loading="lazy"
+									class="h-full w-full object-cover"
+								/>
+							</div>
+							<div
+								class="flex items-center px-[15px] pb-[20px] pt-[15px] lg:px-[30px] lg:pb-[25px] lg:pt-[20px]"
+							>
+								<span
+									class="text-[14px] font-semibold leading-[1.4] text-white lg:text-[22px]"
+								>
+									Utility
+								</span>
+							</div>
+						</a>
+
+						<a
+							href="#"
+							class="flex flex-col overflow-hidden rounded-[20px] bg-surface"
+							aria-label="Browse Sport NFTs"
+						>
+							<div
+								class="aspect-square w-full overflow-hidden rounded-t-[20px] md:aspect-[150/127] lg:aspect-square"
+							>
+								<img
+									src="accets/img/Homepage/site/category-sport.png"
+									alt="Basketball icon over a blurred court on a yellow-green background"
+									width="240"
+									height="240"
+									loading="lazy"
+									class="h-full w-full object-cover"
+								/>
+							</div>
+							<div
+								class="flex items-center px-[15px] pb-[20px] pt-[15px] lg:px-[30px] lg:pb-[25px] lg:pt-[20px]"
+							>
+								<span
+									class="text-[14px] font-semibold leading-[1.4] text-white lg:text-[22px]"
+								>
+									Sport
+								</span>
+							</div>
+						</a>
+
+						<a
+							href="#"
+							class="flex flex-col overflow-hidden rounded-[20px] bg-surface"
+							aria-label="Browse Virtual Worlds NFTs"
+						>
+							<div
+								class="aspect-square w-full overflow-hidden rounded-t-[20px] md:aspect-[150/127] lg:aspect-square"
+							>
+								<img
+									src="accets/img/Homepage/site/category-virtual-worlds.png"
+									alt="Planet icon over a blurred purple landscape"
+									width="240"
+									height="240"
+									loading="lazy"
+									class="h-full w-full object-cover"
+								/>
+							</div>
+							<div
+								class="flex items-center px-[15px] pb-[20px] pt-[15px] lg:px-[30px] lg:pb-[25px] lg:pt-[20px]"
+							>
+								<span
+									class="text-[14px] font-semibold leading-[1.4] text-white lg:text-[22px]"
+								>
+									Virtual Worlds
+								</span>
+							</div>
+						</a>
+					</div>
+				</div>
+			</section>
+
+			<section
+				id="marketplace"
+				class="section-space bg-ink"
+				aria-labelledby="discover-title"
+			>
+				<div
+					class="site-container flex flex-col gap-[30px] lg:gap-[60px]"
+				>
+					<div class="flex items-end justify-between gap-[30px]">
+						<div class="flex min-w-0 flex-col gap-[10px]">
+							<h2
+								id="discover-title"
+								class="section-title text-[28px] font-semibold leading-[1.2] text-white md:text-[32px] lg:text-[38px]"
+							>
+								Discover More NFTs
+							</h2>
+							<p
+								class="text-[16px] font-normal leading-[1.6] text-white lg:text-[22px]"
+							>
+								Explore new trending NFTs
+							</p>
+						</div>
+
+						<a
+							href="#"
+							class="btn btn-outline hidden shrink-0 px-[30px] md:inline-flex lg:px-[50px]"
+						>
+							<img
+								src="accets/img/Homepage/site/icon-eye.svg"
+								alt=""
+								width="20"
+								height="20"
+								class="h-5 w-5"
+							/>
+							<span>See All</span>
+						</a>
+					</div>
+
+					<div
+						class="scroll-row flex flex-col gap-[30px] md:-mx-0 md:flex-row md:snap-x md:snap-mandatory md:overflow-x-auto md:px-0 md:pb-0 lg:overflow-visible"
+						role="list"
+						aria-label="Trending NFTs"
+					>
+						<a
+							href="#"
+							role="listitem"
+							class="flex w-full flex-col overflow-hidden rounded-[20px] bg-surface md:w-[330px] md:min-w-[330px] md:shrink-0 md:snap-start lg:w-auto lg:min-w-0 lg:flex-1"
+						>
+							<div
+								class="h-[296px] w-full shrink-0 overflow-hidden rounded-t-[20px]"
+							>
+								<img
+									src="accets/img/Homepage/site/nft-distant-galaxy.png"
+									alt="A spherical spaceship hovering above a planet with a small figure watching"
+									width="1024"
+									height="1024"
+									loading="lazy"
+									class="h-full w-full object-cover"
+								/>
+							</div>
+							<div
+								class="flex flex-1 flex-col gap-[25px] px-[30px] pb-[25px] pt-[20px]"
+							>
+								<div class="flex flex-col gap-[5px]">
+									<h3
+										class="text-[18px] font-semibold leading-[1.4] text-white lg:text-[22px]"
+									>
+										Distant Galaxy
+									</h3>
+									<div class="flex items-center gap-[12px]">
+										<img
+											src="accets/img/Homepage/site/avatar-moondancer.png"
+											alt=""
+											width="24"
+											height="24"
+											loading="lazy"
+											class="h-6 w-6 rounded-full object-cover"
+										/>
+										<span
+											class="text-[14px] leading-[1.4] text-white lg:font-mono lg:text-[16px]"
+										>
+											MoonDancer
+										</span>
+									</div>
+								</div>
+
+								<div class="flex w-full items-start font-mono">
+									<div
+										class="flex min-w-0 flex-1 flex-col gap-[8px] pr-[21px] text-left"
+									>
+										<p
+											class="text-[10px] leading-[1.1] text-muted lg:text-[12px]"
+										>
+											Price
+										</p>
+										<p
+											class="text-[13px] leading-[1.4] text-white lg:text-[16px]"
+										>
+											1.63 ETH
+										</p>
+									</div>
+									<div
+										class="flex min-w-0 flex-1 flex-col items-end gap-[8px] text-right"
+									>
+										<p
+											class="text-[10px] leading-[1.1] text-muted lg:text-[12px]"
+										>
+											Highest Bid
+										</p>
+										<p
+											class="text-[13px] leading-[1.4] text-white lg:text-[16px]"
+										>
+											0.33 wETH
+										</p>
+									</div>
+								</div>
+							</div>
+						</a>
+
+						<a
+							href="#"
+							role="listitem"
+							class="flex w-full flex-col overflow-hidden rounded-[20px] bg-surface md:w-[330px] md:min-w-[330px] md:shrink-0 md:snap-start lg:w-auto lg:min-w-0 lg:flex-1"
+						>
+							<div
+								class="h-[296px] w-full shrink-0 overflow-hidden rounded-t-[20px]"
+							>
+								<img
+									src="accets/img/Homepage/site/nft-life-on-edena.png"
+									alt="A traveler looking at floating islands and a comet in a bright turquoise sky"
+									width="1024"
+									height="1024"
+									loading="lazy"
+									class="h-full w-full object-cover"
+								/>
+							</div>
+							<div
+								class="flex flex-1 flex-col gap-[25px] px-[30px] pb-[25px] pt-[20px]"
+							>
+								<div class="flex flex-col gap-[5px]">
+									<h3
+										class="text-[18px] font-semibold leading-[1.4] text-white lg:text-[22px]"
+									>
+										Life On Edena
+									</h3>
+									<div class="flex items-center gap-[12px]">
+										<img
+											src="accets/img/Homepage/site/avatar-nebulakid.png"
+											alt=""
+											width="24"
+											height="24"
+											loading="lazy"
+											class="h-6 w-6 rounded-full object-cover"
+										/>
+										<span
+											class="text-[14px] leading-[1.4] text-white lg:font-mono lg:text-[16px]"
+										>
+											NebulaKid
+										</span>
+									</div>
+								</div>
+
+								<div class="flex w-full items-start font-mono">
+									<div
+										class="flex min-w-0 flex-1 flex-col gap-[8px] pr-[21px] text-left"
+									>
+										<p
+											class="text-[10px] leading-[1.1] text-muted lg:text-[12px]"
+										>
+											Price
+										</p>
+										<p
+											class="text-[13px] leading-[1.4] text-white lg:text-[16px]"
+										>
+											1.63 ETH
+										</p>
+									</div>
+									<div
+										class="flex min-w-0 flex-1 flex-col items-end gap-[8px] text-right"
+									>
+										<p
+											class="text-[10px] leading-[1.1] text-muted lg:text-[12px]"
+										>
+											Highest Bid
+										</p>
+										<p
+											class="text-[13px] leading-[1.4] text-white lg:text-[16px]"
+										>
+											0.33 wETH
+										</p>
+									</div>
+								</div>
+							</div>
+						</a>
+
+						<a
+							href="#"
+							role="listitem"
+							class="flex w-full flex-col overflow-hidden rounded-[20px] bg-surface md:w-[330px] md:min-w-[330px] md:shrink-0 md:snap-start lg:w-auto lg:min-w-0 lg:flex-1"
+						>
+							<div
+								class="h-[296px] w-full shrink-0 overflow-hidden rounded-t-[20px]"
+							>
+								<img
+									src="accets/img/Homepage/site/nft-astrofiction.png"
+									alt="Portrait of an astronaut in a white and orange spacesuit on a yellow background"
+									width="1024"
+									height="1024"
+									loading="lazy"
+									class="h-full w-full object-cover"
+								/>
+							</div>
+							<div
+								class="flex flex-1 flex-col gap-[25px] px-[30px] pb-[25px] pt-[20px]"
+							>
+								<div class="flex flex-col gap-[5px]">
+									<h3
+										class="text-[18px] font-semibold leading-[1.4] text-white lg:text-[22px]"
+									>
+										AstroFiction
+									</h3>
+									<div class="flex items-center gap-[12px]">
+										<img
+											src="accets/img/Homepage/site/avatar-spaceone.png"
+											alt=""
+											width="24"
+											height="24"
+											loading="lazy"
+											class="h-6 w-6 rounded-full object-cover"
+										/>
+										<span
+											class="text-[14px] leading-[1.4] text-white lg:font-mono lg:text-[16px]"
+										>
+											Spaceone
+										</span>
+									</div>
+								</div>
+
+								<div class="flex w-full items-start font-mono">
+									<div
+										class="flex min-w-0 flex-1 flex-col gap-[8px] pr-[21px] text-left"
+									>
+										<p
+											class="text-[10px] leading-[1.1] text-muted lg:text-[12px]"
+										>
+											Price
+										</p>
+										<p
+											class="text-[13px] leading-[1.4] text-white lg:text-[16px]"
+										>
+											1.63 ETH
+										</p>
+									</div>
+									<div
+										class="flex min-w-0 flex-1 flex-col items-end gap-[8px] text-right"
+									>
+										<p
+											class="text-[10px] leading-[1.1] text-muted lg:text-[12px]"
+										>
+											Highest Bid
+										</p>
+										<p
+											class="text-[13px] leading-[1.4] text-white lg:text-[16px]"
+										>
+											0.33 wETH
+										</p>
+									</div>
+								</div>
+							</div>
+						</a>
+					</div>
+
+					<a href="#" class="btn btn-outline w-full px-0 md:hidden">
+						<img
+							src="accets/img/Homepage/site/icon-eye.svg"
+							alt=""
+							width="20"
+							height="20"
+							class="h-5 w-5"
+						/>
+						<span>See All</span>
+					</a>
+				</div>
+			</section>
+
+			<section
+				id="highlight"
+				class="relative isolate overflow-hidden bg-ink"
+				aria-labelledby="highlight-title"
+			>
+				<img
+					src="accets/img/Homepage/site/highlight-bg.png"
+					alt=""
+					width="1280"
+					height="660"
+					loading="lazy"
+					class="highlight-bg absolute inset-0 -z-20 h-full w-full object-cover"
+				/>
+				<div
+					class="absolute inset-0 -z-10 bg-highlight-fade"
+					aria-hidden="true"
+				></div>
+
+				<div
+					class="site-container pb-[40px] pt-[200px] md:pb-[60px] md:pt-[260px] lg:pb-[60px] lg:pt-[360px]"
+				>
+					<div
+						class="grid grid-cols-1 gap-[30px] md:grid-cols-[minmax(0,1fr)_auto] md:grid-rows-[auto_auto_auto] md:items-start"
+					>
+						<a
+							href="#"
+							class="inline-flex w-fit items-center gap-[12px] rounded-[20px] bg-surface px-[20px] py-[10px] hover:bg-surface/85 md:col-start-1 md:row-start-1"
+							aria-label="Shroomie — artist profile"
+						>
+							<img
+								src="accets/img/Homepage/site/avatar-shroomie.png"
+								alt=""
+								width="24"
+								height="24"
+								class="h-6 w-6 rounded-full object-cover"
+							/>
+							<span
+								class="text-[16px] font-normal leading-[1.4] text-white"
+								>Shroomie</span
+							>
+						</a>
+
+						<h2
+							id="highlight-title"
+							class="hero-title text-[32px] font-semibold leading-[1.1] text-white md:col-start-1 md:row-start-2 md:text-[32px] lg:text-[51px]"
+						>
+							Magic Mashrooms
+						</h2>
+
+						<div
+							class="w-full rounded-[20px] bg-surface/50 p-[24px] backdrop-blur-[5px] md:col-start-2 md:row-span-3 md:row-start-1 md:w-[230px] md:self-end lg:w-[295px] lg:p-[30px]"
+						>
+							<p
+								class="font-mono text-[12px] font-normal leading-[1.1] text-white"
+							>
+								Auction ends in:
+							</p>
+							<div
+								class="mt-[10px] flex w-full items-start gap-[10px]"
+								role="timer"
+								aria-label="Auction ends in 59 hours, 59 minutes and 59 seconds"
+							>
+								<div
+									class="flex min-w-0 flex-1 flex-col gap-[5px]"
+								>
+									<span
+										class="font-mono text-[32px] font-bold leading-[1.2] text-white lg:text-[38px]"
+									>
+										59
+									</span>
+									<span
+										class="font-mono text-[12px] font-normal leading-[1.1] text-white"
+									>
+										Hours
+									</span>
+								</div>
+								<span
+									class="font-mono text-[24px] font-bold leading-[1.4] text-white lg:text-[28px]"
+									aria-hidden="true"
+								>
+									:
+								</span>
+								<div
+									class="flex min-w-0 flex-1 flex-col gap-[5px]"
+								>
+									<span
+										class="font-mono text-[32px] font-bold leading-[1.2] text-white lg:text-[38px]"
+									>
+										59
+									</span>
+									<span
+										class="font-mono text-[12px] font-normal leading-[1.1] text-white"
+									>
+										Minutes
+									</span>
+								</div>
+								<span
+									class="font-mono text-[24px] font-bold leading-[1.4] text-white lg:text-[28px]"
+									aria-hidden="true"
+								>
+									:
+								</span>
+								<div
+									class="flex min-w-0 flex-1 flex-col gap-[5px]"
+								>
+									<span
+										class="font-mono text-[32px] font-bold leading-[1.2] text-white lg:text-[38px]"
+									>
+										59
+									</span>
+									<span
+										class="font-mono text-[12px] font-normal leading-[1.1] text-white"
+									>
+										Seconds
+									</span>
+								</div>
+							</div>
+						</div>
+
+						<a
+							href="#"
+							class="btn btn-light w-full px-0 md:col-start-1 md:row-start-3 md:w-auto md:justify-self-start md:px-[50px]"
+						>
+							<img
+								src="accets/img/Homepage/site/icon-eye.svg"
+								alt=""
+								width="20"
+								height="20"
+								class="h-5 w-5"
+							/>
+							<span>See NFT</span>
+						</a>
+					</div>
+				</div>
+			</section>
+
+			<section
+				id="how-it-works"
+				class="section-space bg-ink"
+				aria-labelledby="how-title"
+			>
+				<div
+					class="site-container flex flex-col gap-[24px] lg:gap-[48px]"
+				>
+					<div class="flex flex-col items-start gap-[10px]">
+						<h2
+							id="how-title"
+							class="section-title text-[28px] font-semibold leading-[1.2] text-white md:text-[32px] lg:text-[38px]"
+						>
+							How It Works
+						</h2>
+						<p
+							class="text-[16px] font-normal leading-[1.6] text-white lg:text-[22px]"
+						>
+							Find out how to get started
+						</p>
+					</div>
+
+					<div
+						class="grid grid-cols-1 gap-[15px] md:grid-cols-3 lg:gap-[30px]"
+					>
+						<article
+							class="flex flex-row items-center gap-[15px] rounded-[20px] bg-surface p-[20px] md:flex-col md:items-center md:justify-center md:gap-[15px] md:pb-[24px] md:pt-[15px] lg:gap-[20px] lg:px-[30px] lg:pb-[30px] lg:pt-[10px]"
+						>
+							<img
+								src="accets/img/Homepage/site/how-wallet.svg"
+								alt=""
+								width="250"
+								height="250"
+								loading="lazy"
+								class="h-[100px] w-[100px] shrink-0 md:h-[130px] md:w-[130px] lg:h-[250px] lg:w-[250px]"
+							/>
+							<div
+								class="flex min-w-0 flex-1 flex-col gap-[5px] text-left md:flex-none md:items-center md:gap-[10px] md:text-center"
+							>
+								<h3
+									class="text-[16px] font-semibold leading-[1.4] text-white lg:text-[22px]"
+								>
+									Setup Your Wallet
+								</h3>
+								<p
+									class="text-[13px] font-normal leading-[1.4] text-white lg:text-[16px]"
+								>
+									Set up your wallet of choice. Connect it to
+									the Animarket by clicking the wallet icon in
+									the top right corner.
+								</p>
+							</div>
+						</article>
+
+						<article
+							class="flex flex-row items-center gap-[15px] rounded-[20px] bg-surface p-[20px] md:flex-col md:items-center md:justify-center md:gap-[15px] md:pb-[24px] md:pt-[15px] lg:gap-[20px] lg:px-[30px] lg:pb-[30px] lg:pt-[10px]"
+						>
+							<img
+								src="accets/img/Homepage/site/how-collection.svg"
+								alt=""
+								width="250"
+								height="250"
+								loading="lazy"
+								class="h-[100px] w-[100px] shrink-0 md:h-[130px] md:w-[130px] lg:h-[250px] lg:w-[250px]"
+							/>
+							<div
+								class="flex min-w-0 flex-1 flex-col gap-[5px] text-left md:flex-none md:items-center md:gap-[10px] md:text-center"
+							>
+								<h3
+									class="text-[16px] font-semibold leading-[1.4] text-white lg:text-[22px]"
+								>
+									Create Collection
+								</h3>
+								<p
+									class="text-[13px] font-normal leading-[1.4] text-white lg:text-[16px]"
+								>
+									Upload your work and setup your collection.
+									Add a description, social links and floor
+									price.
+								</p>
+							</div>
+						</article>
+
+						<article
+							class="flex flex-row items-center gap-[15px] rounded-[20px] bg-surface p-[20px] md:flex-col md:items-center md:justify-center md:gap-[15px] md:pb-[24px] md:pt-[15px] lg:gap-[20px] lg:px-[30px] lg:pb-[30px] lg:pt-[10px]"
+						>
+							<img
+								src="accets/img/Homepage/site/how-earning.svg"
+								alt=""
+								width="250"
+								height="250"
+								loading="lazy"
+								class="h-[100px] w-[100px] shrink-0 md:h-[130px] md:w-[130px] lg:h-[250px] lg:w-[250px]"
+							/>
+							<div
+								class="flex min-w-0 flex-1 flex-col gap-[5px] text-left md:flex-none md:items-center md:gap-[10px] md:text-center"
+							>
+								<h3
+									class="text-[16px] font-semibold leading-[1.4] text-white lg:text-[22px]"
+								>
+									Start Earning
+								</h3>
+								<p
+									class="text-[13px] font-normal leading-[1.4] text-white lg:text-[16px]"
+								>
+									Choose between auctions and fixed-price
+									listings. Start earning by selling your NFTs
+									or trading others.
+								</p>
+							</div>
+						</article>
+					</div>
+				</div>
+			</section>
+
+			<section
+				id="subscribe"
+				class="bg-ink pb-[60px] pt-[40px] lg:pb-[80px]"
+				aria-labelledby="subscribe-title"
+			>
+				<div class="site-container">
+					<div
+						class="flex flex-col gap-[30px] md:flex-row md:items-center md:gap-[32px] md:rounded-[20px] md:bg-surface md:p-[30px] lg:gap-[80px] lg:p-[60px]"
+					>
+						<div
+							class="aspect-[425/310] w-full overflow-hidden rounded-[20px] md:aspect-auto md:h-[287px] md:w-[300px] md:shrink-0 lg:h-[310px] lg:w-auto lg:flex-1"
+						>
+							<img
+								src="accets/img/Homepage/site/subscribe-astronaut.png"
+								alt="Astronaut in a spacesuit reading a newspaper"
+								width="425"
+								height="310"
+								loading="lazy"
+								class="h-full w-full object-cover"
+							/>
+						</div>
+
+						<div
+							class="flex flex-col gap-[30px] md:min-w-0 md:flex-1 lg:w-[425px] lg:flex-none lg:gap-[40px]"
+						>
+							<div class="flex flex-col gap-[10px]">
+								<h2
+									id="subscribe-title"
+									class="hero-title text-[28px] font-semibold leading-[1.2] text-white lg:text-[38px]"
+								>
+									Join our weekly digest
+								</h2>
+								<p
+									class="text-[16px] font-normal leading-[1.6] text-white lg:text-[22px]"
+								>
+									Get exclusive promotions &amp; updates
+									straight to your inbox.
+								</p>
+							</div>
+
+							<form class="w-full" action="#" method="post">
+								<div
+									class="subscribe-field flex flex-col gap-[15px] rounded-[20px] lg:h-[60px] lg:flex-row lg:items-center lg:gap-0 lg:bg-white lg:pl-[20px]"
+								>
+									<label for="widget-email" class="sr-only"
+										>Email address</label
+									>
+									<input
+										id="widget-email"
+										name="email"
+										type="email"
+										autocomplete="email"
+										required
+										placeholder="Enter your email here"
+										class="subscribe-input h-[60px] w-full rounded-[20px] border-0 bg-white px-[20px] text-[16px] font-normal leading-[1.4] text-ink lg:h-full lg:min-w-0 lg:flex-1 lg:rounded-none lg:bg-transparent lg:px-0"
+									/>
+									<button
+										type="submit"
+										class="inline-flex h-[60px] w-full shrink-0 items-center justify-center gap-[10px] rounded-[20px] bg-primary px-[20px] text-[16px] font-semibold leading-[1.4] text-white hover:bg-primary-dark lg:w-auto lg:px-[24px] xl:px-[30px]"
+									>
+										<img
+											src="accets/img/Homepage/site/icon-envelope.svg"
+											alt=""
+											width="20"
+											height="20"
+											class="h-5 w-5"
+										/>
+										<span>Subscribe</span>
+									</button>
+								</div>
+							</form>
+						</div>
+					</div>
+				</div>
+			</section>
+		</main>
+
+		<footer class="bg-surface py-[40px]" aria-labelledby="footer-heading">
+			<h2 id="footer-heading" class="sr-only">NFT Marketplace footer</h2>
+
+			<div
+				class="mx-auto w-full px-[30px] md:max-w-[834px] md:px-[72px] lg:max-w-[987px] lg:px-0"
+			>
+				<div
+					class="flex flex-col gap-[30px] lg:flex-row lg:items-start lg:justify-between"
+				>
+					<div
+						class="flex flex-col gap-[20px] lg:w-[327px] lg:shrink-0 lg:gap-[30px]"
+					>
+						<a
+							href="index.html"
+							class="inline-flex w-fit items-center rounded-lg"
+							aria-label="NFT Marketplace — home"
+						>
+							<img
+								src="accets/img/Homepage/site/logo.svg"
+								alt="NFT Marketplace"
+								width="243"
+								height="32"
+								class="hidden h-8 w-auto lg:block"
+							/>
+							<img
+								src="accets/img/Homepage/site/logo-small.svg"
+								alt="NFT Marketplace"
+								width="183"
+								height="24"
+								class="h-6 w-auto lg:hidden"
+							/>
+						</a>
+
+						<div class="flex flex-col gap-[20px]">
+							<p
+								class="max-w-none text-[16px] font-normal leading-[1.4] text-light lg:max-w-[240px]"
+							>
+								NFT marketplace UI created with Anima for Figma.
+							</p>
+
+							<div class="flex flex-col gap-[15px]">
+								<p
+									class="text-[16px] font-normal leading-[1.4] text-light lg:leading-[18px]"
+								>
+									Join our community
+								</p>
+								<div class="flex items-center gap-[10px]">
+									<a
+										href="https://discord.com/invite/eQxkYTNxSp"
+										target="_blank"
+										rel="noopener noreferrer"
+										aria-label="NFT Marketplace on Discord"
+										class="inline-flex h-8 w-8 items-center justify-center rounded-lg"
+									>
+										<img
+											src="accets/img/Homepage/site/icon-discord.svg"
+											alt=""
+											width="32"
+											height="32"
+											class="h-8 w-8"
+										/>
+									</a>
+									<a
+										href="https://www.youtube.com/channel/UCXqr0Ca-b73rU9zcpSBJ5cw"
+										target="_blank"
+										rel="noopener noreferrer"
+										aria-label="NFT Marketplace on YouTube"
+										class="inline-flex h-8 w-8 items-center justify-center rounded-lg"
+									>
+										<img
+											src="accets/img/Homepage/site/icon-youtube.svg"
+											alt=""
+											width="32"
+											height="32"
+											class="h-8 w-8"
+										/>
+									</a>
+									<a
+										href="https://twitter.com/animaapp?lang=en"
+										target="_blank"
+										rel="noopener noreferrer"
+										aria-label="NFT Marketplace on Twitter"
+										class="inline-flex h-8 w-8 items-center justify-center rounded-lg"
+									>
+										<img
+											src="accets/img/Homepage/site/icon-twitter.svg"
+											alt=""
+											width="32"
+											height="32"
+											class="h-8 w-8"
+										/>
+									</a>
+									<a
+										href="https://www.instagram.com/animaapp/?hl=en"
+										target="_blank"
+										rel="noopener noreferrer"
+										aria-label="NFT Marketplace on Instagram"
+										class="inline-flex h-8 w-8 items-center justify-center rounded-lg"
+									>
+										<img
+											src="accets/img/Homepage/site/icon-instagram.svg"
+											alt=""
+											width="32"
+											height="32"
+											class="h-8 w-8"
+										/>
+									</a>
+								</div>
+							</div>
+						</div>
+					</div>
+
+					<nav
+						class="flex flex-col gap-[20px] lg:w-[240px] lg:shrink-0 lg:gap-[25px]"
+						aria-label="Footer navigation"
+					>
+						<h3
+							class="font-mono text-[22px] font-bold leading-[1.6] text-white"
+						>
+							Explore
+						</h3>
+						<div
+							class="flex flex-col items-start gap-[20px] text-[16px] font-normal leading-[1.4] text-light"
+						>
+							<a
+								href="Marketplace.html"
+								class="hover:text-primary"
+								>Marketplace</a
+							>
+							<a href="Rankings.html" class="hover:text-primary"
+								>Rankings</a
+							>
+							<a
+								href="ConnectWallet.html"
+								class="hover:text-primary"
+								>Connect a wallet</a
+							>
+						</div>
+					</nav>
+
+					<div
+						class="flex flex-col gap-[20px] lg:w-[420px] lg:shrink-0 lg:gap-[25px]"
+					>
+						<h3
+							class="font-mono text-[22px] font-bold leading-[1.6] text-white"
+						>
+							Join Our Weekly Digest
+						</h3>
+
+						<div class="flex flex-col gap-[20px]">
+							<p
+								class="max-w-none text-[16px] font-normal leading-[1.4] text-light lg:max-w-[330px]"
+							>
+								Get exclusive promotions &amp; updates straight
+								to your inbox.
+							</p>
+
+							<form
+								class="flex w-full flex-col gap-[16px] md:hidden"
+								action="#"
+								method="post"
+							>
+								<label for="footer-email-mobile" class="sr-only"
+									>Email address</label
+								>
+								<input
+									id="footer-email-mobile"
+									name="email"
+									type="email"
+									autocomplete="email"
+									required
+									placeholder="Enter Your Email Address"
+									class="subscribe-input h-[46px] w-full rounded-[20px] border border-muted bg-white px-[20px] text-[16px] font-normal leading-[1.4] text-ink"
+								/>
+								<button
+									type="submit"
+									class="inline-flex h-[46px] w-full items-center justify-center gap-[12px] rounded-[20px] bg-primary px-[50px] text-[16px] font-semibold leading-[1.4] text-white hover:bg-primary-dark"
+								>
+									<img
+										src="accets/img/Homepage/site/icon-envelope.svg"
+										alt=""
+										width="20"
+										height="20"
+										class="h-5 w-5"
+									/>
+									<span>Subscribe</span>
+								</button>
+							</form>
+
+							<form
+								class="hidden w-full md:block md:w-[420px]"
+								action="#"
+								method="post"
+							>
+								<div
+									class="subscribe-field flex h-[60px] items-center rounded-[20px] bg-white pl-[20px]"
+								>
+									<label for="footer-email" class="sr-only"
+										>Email address</label
+									>
+									<input
+										id="footer-email"
+										name="email"
+										type="email"
+										autocomplete="email"
+										required
+										placeholder="Enter your email here"
+										class="subscribe-input h-full min-w-0 flex-1 rounded-none border-0 bg-transparent px-0 text-[16px] font-normal leading-[1.4] text-ink"
+									/>
+									<button
+										type="submit"
+										class="inline-flex h-[60px] w-auto shrink-0 items-center justify-center rounded-[20px] bg-primary px-[50px] text-[16px] font-semibold leading-[1.4] text-white hover:bg-primary-dark"
+									>
+										Subscribe
+									</button>
+								</div>
+							</form>
+						</div>
+					</div>
+				</div>
+
+				<div
+					class="mt-[30px] border-t border-muted pt-[20px] md:mt-[49px] lg:mt-[30px]"
+				>
+					<p class="text-[12px] font-normal leading-[1.1] text-light">
+						© NFT Market. Use this template freely.
+					</p>
+				</div>
+			</div>
+		</footer>
+	</body>
+</html>

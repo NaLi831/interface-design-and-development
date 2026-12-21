@@ -1,0 +1,303 @@
+/* ==========================================================================
+   NFT Marketplace — project styles
+   Tailwind utilities handle the layout; this file contains only the
+   design-system primitives, responsive container and simple static states.
+   No JavaScript, no animations.
+   ========================================================================== */
+
+:root {
+  color-scheme: dark;
+  --color-primary: #a259ff;
+  --color-primary-dark: #7b3fe4;
+  --color-bg: #2b2b2b;
+  --color-surface: #3b3b3b;
+  --color-muted: #858584;
+  --color-light: #cccccc;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-padding-top: 70px;
+  -webkit-text-size-adjust: 100%;
+}
+
+@media (min-width: 1200px) {
+  html {
+    scroll-padding-top: 116px;
+  }
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  overflow-x: hidden;
+  background-color: var(--color-bg);
+  color: #ffffff;
+  font-family: 'Work Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+img,
+svg {
+  display: block;
+}
+
+img {
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+::selection {
+  background: var(--color-primary);
+  color: #ffffff;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 3px;
+}
+
+/* --------------------------------------------------------------------------
+   Layout primitives
+   -------------------------------------------------------------------------- */
+
+.site-container {
+  width: 100%;
+  margin-inline: auto;
+  padding-inline: 30px;
+}
+
+@media (min-width: 768px) {
+  .site-container {
+    max-width: 834px;
+    padding-inline: 72px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .site-container {
+    max-width: 1050px;
+    padding-inline: 0;
+  }
+}
+
+/* Section rhythm: mobile/tablet 40 px, desktop 80 px */
+.section-space {
+  padding-block: 40px;
+}
+
+@media (min-width: 1200px) {
+  .section-space {
+    padding-block: 80px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Buttons
+   -------------------------------------------------------------------------- */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  height: 60px;
+  padding-inline: 50px;
+  border: 2px solid transparent;
+  border-radius: 20px;
+  font-family: 'Work Sans', ui-sans-serif, system-ui, sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+@media (min-width: 768px) and (max-width: 1199px) {
+  .btn {
+    height: 52px;
+  }
+}
+
+.btn-primary {
+  background-color: var(--color-primary);
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background-color: var(--color-primary-dark);
+}
+
+.btn-outline {
+  background-color: transparent;
+  border-color: var(--color-primary);
+  color: #ffffff;
+}
+
+.btn-outline:hover {
+  background-color: rgba(162, 89, 255, 0.12);
+}
+
+.btn-light {
+  background-color: #ffffff;
+  color: var(--color-bg);
+}
+
+.btn-light:hover {
+  background-color: #f2ecff;
+}
+
+/* --------------------------------------------------------------------------
+   Horizontal card rails (hidden scrollbars, swipeable on touch)
+   -------------------------------------------------------------------------- */
+
+.scroll-row {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-inline: contain;
+}
+
+.scroll-row::-webkit-scrollbar {
+  display: none;
+}
+
+/* --------------------------------------------------------------------------
+   Header navigation
+   -------------------------------------------------------------------------- */
+
+.nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.06);
+}
+
+/* Mobile menu built on <details>/<summary> */
+.mobile-nav > summary {
+  list-style: none;
+}
+
+.mobile-nav > summary::-webkit-details-marker {
+  display: none;
+}
+
+.mobile-menu-link {
+  display: flex;
+  align-items: center;
+  min-height: 48px;
+  padding-inline: 16px;
+  border-radius: 16px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: #ffffff;
+}
+
+.mobile-menu-link:hover {
+  background-color: rgba(162, 89, 255, 0.16);
+}
+
+/* --------------------------------------------------------------------------
+   NFT highlight
+   -------------------------------------------------------------------------- */
+
+.highlight-bg {
+  object-position: center 38%;
+}
+
+@media (max-width: 767px) {
+  .highlight-bg {
+    object-position: center 36%;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Subscribe forms
+   -------------------------------------------------------------------------- */
+
+.subscribe-input::placeholder {
+  color: #2b2b2b;
+  opacity: 1;
+}
+
+.subscribe-input:focus-visible {
+  outline: none;
+}
+
+.subscribe-field:has(.subscribe-input:focus-visible) {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 3px;
+}
+
+/* --------------------------------------------------------------------------
+   Create Account form fields
+   -------------------------------------------------------------------------- */
+
+.form-input::placeholder {
+  color: #2b2b2b;
+  opacity: 1;
+}
+
+.form-input:focus-visible {
+  outline: none;
+}
+
+.form-field:has(.form-input:focus-visible) {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 3px;
+}
+
+/* --------------------------------------------------------------------------
+   Marketplace search field
+   -------------------------------------------------------------------------- */
+
+.search-input::placeholder {
+  color: #858584;
+  opacity: 1;
+}
+
+.search-input:focus-visible {
+  outline: none;
+}
+
+.search-field:has(.search-input:focus-visible) {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 3px;
+}
+
+/* --------------------------------------------------------------------------
+   Skip link (visible only on keyboard focus)
+   -------------------------------------------------------------------------- */
+
+.skip-link {
+  position: fixed;
+  top: 10px;
+  left: 10px;
+  z-index: 100;
+  padding: 12px 18px;
+  border-radius: 12px;
+  background: var(--color-primary);
+  color: #ffffff;
+  font-weight: 600;
+  transform: translateY(-200%);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}

@@ -1,0 +1,1293 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<meta name="theme-color" content="#2B2B2B" />
+		<meta
+			name="description"
+			content="Animakid — NFT artist profile: volume, NFTs sold, followers and created NFTs."
+		/>
+		<title>NFT Marketplace — Animakid</title>
+
+		<link
+			rel="icon"
+			type="image/svg+xml"
+			href="accets/img/Homepage/site/logo-small.svg"
+		/>
+
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Work+Sans:wght@400;500;600;700&display=swap"
+			rel="stylesheet"
+		/>
+
+		<script src="https://cdn.tailwindcss.com"></script>
+		<script src="tailwind.config.js"></script>
+		<link rel="stylesheet" href="css/styles.css" />
+	</head>
+
+	<body class="bg-ink font-sans text-white antialiased">
+		<a class="skip-link" href="#main-content">Skip to content</a>
+
+		<header class="sticky top-0 z-50 bg-ink">
+			<div
+				class="flex h-[54px] items-center justify-between px-[30px] md:px-[50px] lg:h-[100px] lg:px-[50px]"
+			>
+				<a
+					href="index.html"
+					class="inline-flex shrink-0 items-center rounded-lg"
+					aria-label="NFT Marketplace — home"
+				>
+					<img
+						src="accets/img/Homepage/site/logo.svg"
+						alt="NFT Marketplace"
+						width="243"
+						height="32"
+						class="hidden h-8 w-auto lg:block"
+					/>
+					<img
+						src="accets/img/Homepage/site/logo-small.svg"
+						alt="NFT Marketplace"
+						width="183"
+						height="24"
+						class="h-6 w-auto lg:hidden"
+					/>
+				</a>
+
+				<!-- Desktop nav -->
+				<nav
+					class="hidden items-center justify-end gap-[10px] lg:flex"
+					aria-label="Main navigation"
+				>
+					<a
+						href="Marketplace.html"
+						class="nav-link flex h-[46px] items-center justify-center rounded-[20px] px-[20px] text-center text-[16px] font-semibold leading-[1.4] text-white"
+					>
+						Marketplace
+					</a>
+					<a
+						href="Rankings.html"
+						class="nav-link flex h-[46px] items-center justify-center rounded-[20px] px-[20px] text-center text-[16px] font-semibold leading-[1.4] text-white"
+					>
+						Rankings
+					</a>
+					<a
+						href="ConnectWallet.html"
+						class="nav-link flex h-[46px] items-center justify-center rounded-[20px] px-[20px] text-center text-[16px] font-semibold leading-[1.4] text-white"
+						aria-current="page"
+					>
+						Connect a wallet
+					</a>
+					<a
+						href="CreateAccount.html"
+						class="inline-flex h-[60px] items-center justify-center gap-[12px] rounded-[20px] bg-primary px-[30px] text-center text-[16px] font-semibold leading-[1.4] text-white hover:bg-primary-dark"
+					>
+						<img
+							src="accets/img/Homepage/site/icon-user.svg"
+							alt=""
+							width="20"
+							height="20"
+							class="h-5 w-5"
+						/>
+						<span>Sign Up</span>
+					</a>
+				</nav>
+
+				<!-- Mobile / tablet nav -->
+				<details class="mobile-nav lg:hidden">
+					<summary
+						class="flex h-[40px] w-[40px] cursor-pointer list-none items-center justify-center rounded-xl text-white hover:bg-white/10"
+						aria-label="Open navigation menu"
+					>
+						<img
+							src="accets/img/Homepage/site/icon-menu.svg"
+							alt=""
+							width="24"
+							height="24"
+							class="h-6 w-6"
+						/>
+					</summary>
+
+					<nav
+						class="absolute right-[15px] top-[52px] w-[calc(100vw-30px)] max-w-[360px] rounded-[20px] border border-white/5 bg-surface p-[20px] shadow-menu"
+						aria-label="Mobile navigation"
+					>
+						<div class="flex flex-col gap-[4px]">
+							<a href="Marketplace.html" class="mobile-menu-link"
+								>Marketplace</a
+							>
+							<a href="Rankings.html" class="mobile-menu-link"
+								>Rankings</a
+							>
+							<a
+								href="ConnectWallet.html"
+								class="mobile-menu-link"
+								aria-current="page"
+								>Connect a wallet</a
+							>
+							<a
+								href="CreateAccount.html"
+								class="mt-[12px] inline-flex h-[52px] w-full items-center justify-center gap-[12px] rounded-[20px] bg-primary px-[30px] text-[16px] font-semibold leading-[1.4] text-white hover:bg-primary-dark"
+							>
+								<img
+									src="accets/img/Homepage/site/icon-user.svg"
+									alt=""
+									width="20"
+									height="20"
+									class="h-5 w-5"
+								/>
+								<span>Sign Up</span>
+							</a>
+						</div>
+					</nav>
+				</details>
+			</div>
+		</header>
+
+		<main id="main-content">
+			<section aria-label="Artist cover" class="bg-ink">
+				<div class="relative">
+					<img
+						src="accets/img/Artist Page/Image PlaceHolder.png"
+						alt=""
+						width="1280"
+						height="320"
+						class="h-[250px] w-full object-cover md:h-[280px] lg:h-[320px]"
+					/>
+					<div
+						class="pointer-events-none absolute inset-0"
+						style="
+							background-image: linear-gradient(
+								180deg,
+								rgba(162, 89, 255, 0) 21.875%,
+								#a259ff 95.3%
+							);
+						"
+					></div>
+				</div>
+
+				<div
+					class="site-container relative -mt-[70px] flex justify-center md:justify-start"
+				>
+					<img
+						src="accets/img/Artist Page/Avatar.png"
+						alt="Animakid avatar"
+						width="124"
+						height="124"
+						class="h-[120px] w-[120px] rounded-[20px] border-2 border-ink object-cover"
+					/>
+				</div>
+			</section>
+
+			<section
+				class="bg-ink py-[30px] lg:py-[40px]"
+				aria-labelledby="artist-name"
+			>
+				<div
+					class="site-container flex flex-col gap-[30px] lg:grid lg:grid-cols-[599px_1fr] lg:gap-x-[100px] lg:gap-y-[26px]"
+				>
+					<h1
+						id="artist-name"
+						class="text-[28px] font-semibold capitalize leading-[1.4] text-white md:text-[38px] md:leading-[1.2] lg:col-start-1 lg:row-start-1 lg:text-[51px] lg:leading-[1.1]"
+					>
+						Animakid
+					</h1>
+
+					<div
+						class="flex flex-col gap-[20px] md:flex-row lg:col-start-2 lg:row-start-1"
+					>
+						<button
+							type="button"
+							class="btn btn-primary w-full px-0 md:h-[60px] md:w-auto md:px-[20px]"
+						>
+							<img
+								src="accets/img/Artist Page/Copy.svg"
+								alt=""
+								width="20"
+								height="20"
+								class="h-5 w-5 shrink-0"
+							/>
+							<span>0xc0E3...B79C</span>
+						</button>
+						<button
+							type="button"
+							class="btn btn-outline w-full md:h-[60px] md:w-auto md:px-[30px]"
+						>
+							<img
+								src="accets/img/Artist Page/Plus.svg"
+								alt=""
+								width="20"
+								height="20"
+								class="h-5 w-5 shrink-0"
+							/>
+							<span>Follow</span>
+						</button>
+					</div>
+
+					<div
+						class="flex flex-col gap-[30px] lg:col-start-1 lg:row-start-2"
+					>
+						<div class="grid grid-cols-3 gap-[20px] md:w-[511px]">
+							<div>
+								<p
+									class="font-mono text-[22px] font-bold leading-[1.6] text-white lg:text-[28px] lg:leading-[1.4]"
+								>
+									250k+
+								</p>
+								<p
+									class="text-[16px] font-normal leading-[1.4] text-white lg:text-[22px] lg:leading-[1.6]"
+								>
+									Volume
+								</p>
+							</div>
+							<div>
+								<p
+									class="font-mono text-[22px] font-bold leading-[1.6] text-white lg:text-[28px] lg:leading-[1.4]"
+								>
+									50+
+								</p>
+								<p
+									class="text-[16px] font-normal leading-[1.4] text-white lg:text-[22px] lg:leading-[1.6]"
+								>
+									NFTs Sold
+								</p>
+							</div>
+							<div>
+								<p
+									class="font-mono text-[22px] font-bold leading-[1.6] text-white lg:text-[28px] lg:leading-[1.4]"
+								>
+									3000+
+								</p>
+								<p
+									class="text-[16px] font-normal leading-[1.4] text-white lg:text-[22px] lg:leading-[1.6]"
+								>
+									Followers
+								</p>
+							</div>
+						</div>
+
+						<div class="flex flex-col gap-[10px]">
+							<h2
+								class="font-mono text-[16px] font-normal leading-[1.4] text-muted lg:text-[22px] lg:font-bold lg:leading-[1.6]"
+							>
+								Bio
+							</h2>
+							<p
+								class="text-[16px] font-normal leading-[1.4] text-white lg:text-[22px] lg:capitalize lg:leading-[1.6]"
+							>
+								The internet's friendliest designer kid.
+							</p>
+						</div>
+
+						<div class="flex flex-col gap-[10px]">
+							<h2
+								class="font-mono text-[16px] font-normal leading-[1.4] text-muted lg:text-[22px] lg:font-bold lg:leading-[1.6]"
+							>
+								Links
+							</h2>
+							<div class="flex items-center gap-[10px]">
+								<a
+									href="#"
+									aria-label="Animakid website"
+									class="inline-flex rounded-lg"
+								>
+									<img
+										src="accets/img/Artist Page/icon-globe.svg"
+										alt=""
+										width="32"
+										height="32"
+										class="h-6 w-6 lg:h-8 lg:w-8"
+									/>
+								</a>
+								<a
+									href="https://discord.com/invite/eQxkYTNxSp"
+									target="_blank"
+									rel="noopener noreferrer"
+									aria-label="Animakid on Discord"
+									class="inline-flex rounded-lg"
+								>
+									<img
+										src="accets/img/Homepage/site/icon-discord.svg"
+										alt=""
+										width="32"
+										height="32"
+										class="h-6 w-6 lg:h-8 lg:w-8"
+									/>
+								</a>
+								<a
+									href="https://www.youtube.com/channel/UCXqr0Ca-b73rU9zcpSBJ5cw"
+									target="_blank"
+									rel="noopener noreferrer"
+									aria-label="Animakid on YouTube"
+									class="inline-flex rounded-lg"
+								>
+									<img
+										src="accets/img/Homepage/site/icon-youtube.svg"
+										alt=""
+										width="32"
+										height="32"
+										class="h-6 w-6 lg:h-8 lg:w-8"
+									/>
+								</a>
+								<a
+									href="https://twitter.com/animaapp?lang=en"
+									target="_blank"
+									rel="noopener noreferrer"
+									aria-label="Animakid on Twitter"
+									class="inline-flex rounded-lg"
+								>
+									<img
+										src="accets/img/Homepage/site/icon-twitter.svg"
+										alt=""
+										width="32"
+										height="32"
+										class="h-6 w-6 lg:h-8 lg:w-8"
+									/>
+								</a>
+								<a
+									href="https://www.instagram.com/animaapp/?hl=en"
+									target="_blank"
+									rel="noopener noreferrer"
+									aria-label="Animakid on Instagram"
+									class="inline-flex rounded-lg"
+								>
+									<img
+										src="accets/img/Homepage/site/icon-instagram.svg"
+										alt=""
+										width="32"
+										height="32"
+										class="h-6 w-6 lg:h-8 lg:w-8"
+									/>
+								</a>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section
+				class="border-t border-surface"
+				aria-label="Artist NFT tabs"
+			>
+				<div class="site-container mt-[9px]">
+					<div
+						class="flex h-[60px]"
+						role="tablist"
+						aria-label="NFT categories"
+					>
+						<a
+							href="#created"
+							role="tab"
+							aria-selected="true"
+							class="flex flex-1 items-center justify-center gap-[6px] border-b border-muted text-[16px] font-semibold leading-[1.4] text-white md:gap-[16px] md:px-[30px] lg:text-[22px]"
+						>
+							Created
+							<span
+								class="rounded-[20px] bg-muted px-[6px] py-[5px] font-mono text-[12px] font-normal leading-[1.1] text-white md:px-[10px] lg:text-[16px] lg:leading-[1.4]"
+							>
+								302
+							</span>
+						</a>
+						<a
+							href="#owned"
+							role="tab"
+							aria-selected="false"
+							class="flex flex-1 items-center justify-center gap-[6px] border-b border-transparent text-[16px] font-semibold leading-[1.4] text-muted md:gap-[16px] md:px-[30px] lg:text-[22px]"
+						>
+							Owned
+							<span
+								class="rounded-[20px] bg-surface px-[6px] py-[5px] font-mono text-[12px] font-normal leading-[1.1] text-white md:px-[10px] lg:text-[16px] lg:leading-[1.4]"
+							>
+								67
+							</span>
+						</a>
+						<a
+							href="#collection"
+							role="tab"
+							aria-selected="false"
+							class="flex flex-1 items-center justify-center gap-[6px] border-b border-transparent text-[16px] font-semibold leading-[1.4] text-muted md:gap-[16px] md:px-[30px] lg:text-[22px]"
+						>
+							Collection
+							<span
+								class="rounded-[20px] bg-surface px-[6px] py-[5px] font-mono text-[12px] font-normal leading-[1.1] text-white md:px-[10px] lg:text-[16px] lg:leading-[1.4]"
+							>
+								4
+							</span>
+						</a>
+					</div>
+				</div>
+			</section>
+
+			<section
+				class="bg-surface py-[80px]"
+				aria-labelledby="created-nfts-title"
+			>
+				<h2 id="created-nfts-title" class="sr-only">
+					NFTs created by Animakid
+				</h2>
+				<div class="site-container">
+					<div
+						class="grid grid-cols-1 gap-[30px] md:grid-cols-2 lg:grid-cols-3"
+					>
+						<article
+							class="flex flex-col overflow-hidden rounded-[20px] bg-ink"
+						>
+							<img
+								src="accets/img/Artist Page/nft-distant-galaxy.png"
+								alt="Distant Galaxy — NFT by Animakid"
+								width="330"
+								height="295"
+								class="h-[262px] w-full object-cover md:h-[295px]"
+							/>
+
+							<div
+								class="flex flex-col gap-[25px] px-[20px] pb-[25px] pt-[20px] md:px-[30px]"
+							>
+								<div class="flex flex-col gap-[5px]">
+									<h3
+										class="text-[22px] font-semibold capitalize leading-[1.4] text-white"
+									>
+										Distant Galaxy
+									</h3>
+									<div class="flex items-center gap-[12px]">
+										<img
+											src="accets/img/Artist Page/Avatar (1).png"
+											alt=""
+											width="24"
+											height="24"
+											class="h-6 w-6 shrink-0 rounded-full"
+										/>
+										<p
+											class="font-mono text-[16px] font-normal leading-[1.4] text-white"
+										>
+											Animakid
+										</p>
+									</div>
+								</div>
+
+								<div class="flex w-full">
+									<div
+										class="flex w-1/2 flex-col gap-[8px] pr-[21px]"
+									>
+										<p
+											class="font-mono text-[12px] font-normal leading-[1.1] text-muted"
+										>
+											Price
+										</p>
+										<p
+											class="font-mono text-[12px] font-normal leading-[1.1] text-white md:text-[16px] md:leading-[1.4]"
+										>
+											1.63 ETH
+										</p>
+									</div>
+									<div
+										class="flex w-1/2 flex-col items-end gap-[8px] text-right"
+									>
+										<p
+											class="font-mono text-[12px] font-normal leading-[1.1] text-muted"
+										>
+											Highest Bid
+										</p>
+										<p
+											class="font-mono text-[12px] font-normal leading-[1.1] text-white md:text-[16px] md:leading-[1.4]"
+										>
+											0.33 wETH
+										</p>
+									</div>
+								</div>
+							</div>
+						</article>
+
+						<article
+							class="flex flex-col overflow-hidden rounded-[20px] bg-ink"
+						>
+							<img
+								src="accets/img/Artist Page/nft-life-on-edena.png"
+								alt="Life On Edena — NFT by Animakid"
+								width="330"
+								height="295"
+								class="h-[262px] w-full object-cover md:h-[295px]"
+							/>
+
+							<div
+								class="flex flex-col gap-[25px] px-[20px] pb-[25px] pt-[20px] md:px-[30px]"
+							>
+								<div class="flex flex-col gap-[5px]">
+									<h3
+										class="text-[22px] font-semibold capitalize leading-[1.4] text-white"
+									>
+										Life On Edena
+									</h3>
+									<div class="flex items-center gap-[12px]">
+										<img
+											src="accets/img/Artist Page/Avatar (1).png"
+											alt=""
+											width="24"
+											height="24"
+											class="h-6 w-6 shrink-0 rounded-full"
+										/>
+										<p
+											class="font-mono text-[16px] font-normal leading-[1.4] text-white"
+										>
+											Animakid
+										</p>
+									</div>
+								</div>
+
+								<div class="flex w-full">
+									<div
+										class="flex w-1/2 flex-col gap-[8px] pr-[21px]"
+									>
+										<p
+											class="font-mono text-[12px] font-normal leading-[1.1] text-muted"
+										>
+											Price
+										</p>
+										<p
+											class="font-mono text-[12px] font-normal leading-[1.1] text-white md:text-[16px] md:leading-[1.4]"
+										>
+											1.63 ETH
+										</p>
+									</div>
+									<div
+										class="flex w-1/2 flex-col items-end gap-[8px] text-right"
+									>
+										<p
+											class="font-mono text-[12px] font-normal leading-[1.1] text-muted"
+										>
+											Highest Bid
+										</p>
+										<p
+											class="font-mono text-[12px] font-normal leading-[1.1] text-white md:text-[16px] md:leading-[1.4]"
+										>
+											0.33 wETH
+										</p>
+									</div>
+								</div>
+							</div>
+						</article>
+
+						<article
+							class="flex flex-col overflow-hidden rounded-[20px] bg-ink"
+						>
+							<img
+								src="accets/img/Artist Page/nft-astrofiction.png"
+								alt="AstroFiction — NFT by Animakid"
+								width="330"
+								height="295"
+								class="h-[262px] w-full object-cover md:h-[295px]"
+							/>
+
+							<div
+								class="flex flex-col gap-[25px] px-[20px] pb-[25px] pt-[20px] md:px-[30px]"
+							>
+								<div class="flex flex-col gap-[5px]">
+									<h3
+										class="text-[22px] font-semibold capitalize leading-[1.4] text-white"
+									>
+										AstroFiction
+									</h3>
+									<div class="flex items-center gap-[12px]">
+										<img
+											src="accets/img/Artist Page/Avatar (1).png"
+											alt=""
+											width="24"
+											height="24"
+											class="h-6 w-6 shrink-0 rounded-full"
+										/>
+										<p
+											class="font-mono text-[16px] font-normal leading-[1.4] text-white"
+										>
+											Animakid
+										</p>
+									</div>
+								</div>
+
+								<div class="flex w-full">
+									<div
+										class="flex w-1/2 flex-col gap-[8px] pr-[21px]"
+									>
+										<p
+											class="font-mono text-[12px] font-normal leading-[1.1] text-muted"
+										>
+											Price
+										</p>
+										<p
+											class="font-mono text-[12px] font-normal leading-[1.1] text-white md:text-[16px] md:leading-[1.4]"
+										>
+											1.63 ETH
+										</p>
+									</div>
+									<div
+										class="flex w-1/2 flex-col items-end gap-[8px] text-right"
+									>
+										<p
+											class="font-mono text-[12px] font-normal leading-[1.1] text-muted"
+										>
+											Highest Bid
+										</p>
+										<p
+											class="font-mono text-[12px] font-normal leading-[1.1] text-white md:text-[16px] md:leading-[1.4]"
+										>
+											0.33 wETH
+										</p>
+									</div>
+								</div>
+							</div>
+						</article>
+
+						<article
+							class="hidden md:flex flex-col overflow-hidden rounded-[20px] bg-ink"
+						>
+							<img
+								src="accets/img/Artist Page/nft-cryptocity.png"
+								alt="CryptoCity — NFT by Animakid"
+								width="330"
+								height="295"
+								class="h-[262px] w-full object-cover md:h-[295px]"
+							/>
+
+							<div
+								class="flex flex-col gap-[25px] px-[20px] pb-[25px] pt-[20px] md:px-[30px]"
+							>
+								<div class="flex flex-col gap-[5px]">
+									<h3
+										class="text-[22px] font-semibold capitalize leading-[1.4] text-white"
+									>
+										CryptoCity
+									</h3>
+									<div class="flex items-center gap-[12px]">
+										<img
+											src="accets/img/Artist Page/Avatar (1).png"
+											alt=""
+											width="24"
+											height="24"
+											class="h-6 w-6 shrink-0 rounded-full"
+										/>
+										<p
+											class="font-mono text-[16px] font-normal leading-[1.4] text-white"
+										>
+											Animakid
+										</p>
+									</div>
+								</div>
+
+								<div class="flex w-full">
+									<div
+										class="flex w-1/2 flex-col gap-[8px] pr-[21px]"
+									>
+										<p
+											class="font-mono text-[12px] font-normal leading-[1.1] text-muted"
+										>
+											Price
+										</p>
+										<p
+											class="font-mono text-[12px] font-normal leading-[1.1] text-white md:text-[16px] md:leading-[1.4]"
+										>
+											1.63 ETH
+										</p>
+									</div>
+									<div
+										class="flex w-1/2 flex-col items-end gap-[8px] text-right"
+									>
+										<p
+											class="font-mono text-[12px] font-normal leading-[1.1] text-muted"
+										>
+											Highest Bid
+										</p>
+										<p
+											class="font-mono text-[12px] font-normal leading-[1.1] text-white md:text-[16px] md:leading-[1.4]"
+										>
+											0.33 wETH
+										</p>
+									</div>
+								</div>
+							</div>
+						</article>
+
+						<article
+							class="hidden md:flex flex-col overflow-hidden rounded-[20px] bg-ink"
+						>
+							<img
+								src="accets/img/Artist Page/nft-colorfuldog-0524.png"
+								alt="ColorfulDog 0524 — NFT by Animakid"
+								width="330"
+								height="295"
+								class="h-[262px] w-full object-cover md:h-[295px]"
+							/>
+
+							<div
+								class="flex flex-col gap-[25px] px-[20px] pb-[25px] pt-[20px] md:px-[30px]"
+							>
+								<div class="flex flex-col gap-[5px]">
+									<h3
+										class="text-[22px] font-semibold capitalize leading-[1.4] text-white"
+									>
+										ColorfulDog 0524
+									</h3>
+									<div class="flex items-center gap-[12px]">
+										<img
+											src="accets/img/Artist Page/Avatar (1).png"
+											alt=""
+											width="24"
+											height="24"
+											class="h-6 w-6 shrink-0 rounded-full"
+										/>
+										<p
+											class="font-mono text-[16px] font-normal leading-[1.4] text-white"
+										>
+											Animakid
+										</p>
+									</div>
+								</div>
+
+								<div class="flex w-full">
+									<div
+										class="flex w-1/2 flex-col gap-[8px] pr-[21px]"
+									>
+										<p
+											class="font-mono text-[12px] font-normal leading-[1.1] text-muted"
+										>
+											Price
+										</p>
+										<p
+											class="font-mono text-[12px] font-normal leading-[1.1] text-white md:text-[16px] md:leading-[1.4]"
+										>
+											1.63 ETH
+										</p>
+									</div>
+									<div
+										class="flex w-1/2 flex-col items-end gap-[8px] text-right"
+									>
+										<p
+											class="font-mono text-[12px] font-normal leading-[1.1] text-muted"
+										>
+											Highest Bid
+										</p>
+										<p
+											class="font-mono text-[12px] font-normal leading-[1.1] text-white md:text-[16px] md:leading-[1.4]"
+										>
+											0.33 wETH
+										</p>
+									</div>
+								</div>
+							</div>
+						</article>
+
+						<article
+							class="hidden md:flex flex-col overflow-hidden rounded-[20px] bg-ink"
+						>
+							<img
+								src="accets/img/Artist Page/nft-space-tales.png"
+								alt="Space Tales — NFT by Animakid"
+								width="330"
+								height="295"
+								class="h-[262px] w-full object-cover md:h-[295px]"
+							/>
+
+							<div
+								class="flex flex-col gap-[25px] px-[20px] pb-[25px] pt-[20px] md:px-[30px]"
+							>
+								<div class="flex flex-col gap-[5px]">
+									<h3
+										class="text-[22px] font-semibold capitalize leading-[1.4] text-white"
+									>
+										Space Tales
+									</h3>
+									<div class="flex items-center gap-[12px]">
+										<img
+											src="accets/img/Artist Page/Avatar (1).png"
+											alt=""
+											width="24"
+											height="24"
+											class="h-6 w-6 shrink-0 rounded-full"
+										/>
+										<p
+											class="font-mono text-[16px] font-normal leading-[1.4] text-white"
+										>
+											Animakid
+										</p>
+									</div>
+								</div>
+
+								<div class="flex w-full">
+									<div
+										class="flex w-1/2 flex-col gap-[8px] pr-[21px]"
+									>
+										<p
+											class="font-mono text-[12px] font-normal leading-[1.1] text-muted"
+										>
+											Price
+										</p>
+										<p
+											class="font-mono text-[12px] font-normal leading-[1.1] text-white md:text-[16px] md:leading-[1.4]"
+										>
+											1.63 ETH
+										</p>
+									</div>
+									<div
+										class="flex w-1/2 flex-col items-end gap-[8px] text-right"
+									>
+										<p
+											class="font-mono text-[12px] font-normal leading-[1.1] text-muted"
+										>
+											Highest Bid
+										</p>
+										<p
+											class="font-mono text-[12px] font-normal leading-[1.1] text-white md:text-[16px] md:leading-[1.4]"
+										>
+											0.33 wETH
+										</p>
+									</div>
+								</div>
+							</div>
+						</article>
+
+						<article
+							class="hidden lg:flex flex-col overflow-hidden rounded-[20px] bg-ink"
+						>
+							<img
+								src="accets/img/Artist Page/nft-cherry-blossom-girl-037.png"
+								alt="Cherry Blossom Girl 037 — NFT by Animakid"
+								width="330"
+								height="295"
+								class="h-[262px] w-full object-cover md:h-[295px]"
+							/>
+
+							<div
+								class="flex flex-col gap-[25px] px-[20px] pb-[25px] pt-[20px] md:px-[30px]"
+							>
+								<div class="flex flex-col gap-[5px]">
+									<h3
+										class="text-[22px] font-semibold capitalize leading-[1.4] text-white"
+									>
+										Cherry Blossom Girl 037
+									</h3>
+									<div class="flex items-center gap-[12px]">
+										<img
+											src="accets/img/Artist Page/Avatar (1).png"
+											alt=""
+											width="24"
+											height="24"
+											class="h-6 w-6 shrink-0 rounded-full"
+										/>
+										<p
+											class="font-mono text-[16px] font-normal leading-[1.4] text-white"
+										>
+											Animakid
+										</p>
+									</div>
+								</div>
+
+								<div class="flex w-full">
+									<div
+										class="flex w-1/2 flex-col gap-[8px] pr-[21px]"
+									>
+										<p
+											class="font-mono text-[12px] font-normal leading-[1.1] text-muted"
+										>
+											Price
+										</p>
+										<p
+											class="font-mono text-[12px] font-normal leading-[1.1] text-white md:text-[16px] md:leading-[1.4]"
+										>
+											1.63 ETH
+										</p>
+									</div>
+									<div
+										class="flex w-1/2 flex-col items-end gap-[8px] text-right"
+									>
+										<p
+											class="font-mono text-[12px] font-normal leading-[1.1] text-muted"
+										>
+											Highest Bid
+										</p>
+										<p
+											class="font-mono text-[12px] font-normal leading-[1.1] text-white md:text-[16px] md:leading-[1.4]"
+										>
+											0.33 wETH
+										</p>
+									</div>
+								</div>
+							</div>
+						</article>
+
+						<article
+							class="hidden lg:flex flex-col overflow-hidden rounded-[20px] bg-ink"
+						>
+							<img
+								src="accets/img/Artist Page/nft-dancing-robots-0987.png"
+								alt="Dancing Robots 0987 — NFT by Animakid"
+								width="330"
+								height="295"
+								class="h-[262px] w-full object-cover md:h-[295px]"
+							/>
+
+							<div
+								class="flex flex-col gap-[25px] px-[20px] pb-[25px] pt-[20px] md:px-[30px]"
+							>
+								<div class="flex flex-col gap-[5px]">
+									<h3
+										class="text-[22px] font-semibold capitalize leading-[1.4] text-white"
+									>
+										Dancing Robots 0987
+									</h3>
+									<div class="flex items-center gap-[12px]">
+										<img
+											src="accets/img/Artist Page/Avatar (1).png"
+											alt=""
+											width="24"
+											height="24"
+											class="h-6 w-6 shrink-0 rounded-full"
+										/>
+										<p
+											class="font-mono text-[16px] font-normal leading-[1.4] text-white"
+										>
+											Animakid
+										</p>
+									</div>
+								</div>
+
+								<div class="flex w-full">
+									<div
+										class="flex w-1/2 flex-col gap-[8px] pr-[21px]"
+									>
+										<p
+											class="font-mono text-[12px] font-normal leading-[1.1] text-muted"
+										>
+											Price
+										</p>
+										<p
+											class="font-mono text-[12px] font-normal leading-[1.1] text-white md:text-[16px] md:leading-[1.4]"
+										>
+											1.63 ETH
+										</p>
+									</div>
+									<div
+										class="flex w-1/2 flex-col items-end gap-[8px] text-right"
+									>
+										<p
+											class="font-mono text-[12px] font-normal leading-[1.1] text-muted"
+										>
+											Highest Bid
+										</p>
+										<p
+											class="font-mono text-[12px] font-normal leading-[1.1] text-white md:text-[16px] md:leading-[1.4]"
+										>
+											0.33 wETH
+										</p>
+									</div>
+								</div>
+							</div>
+						</article>
+
+						<article
+							class="hidden lg:flex flex-col overflow-hidden rounded-[20px] bg-ink"
+						>
+							<img
+								src="accets/img/Artist Page/nft-icecream-ape.png"
+								alt="IceCream Ape — NFT by Animakid"
+								width="330"
+								height="295"
+								class="h-[262px] w-full object-cover md:h-[295px]"
+							/>
+
+							<div
+								class="flex flex-col gap-[25px] px-[20px] pb-[25px] pt-[20px] md:px-[30px]"
+							>
+								<div class="flex flex-col gap-[5px]">
+									<h3
+										class="text-[22px] font-semibold capitalize leading-[1.4] text-white"
+									>
+										IceCream Ape
+									</h3>
+									<div class="flex items-center gap-[12px]">
+										<img
+											src="accets/img/Artist Page/Avatar (1).png"
+											alt=""
+											width="24"
+											height="24"
+											class="h-6 w-6 shrink-0 rounded-full"
+										/>
+										<p
+											class="font-mono text-[16px] font-normal leading-[1.4] text-white"
+										>
+											Animakid
+										</p>
+									</div>
+								</div>
+
+								<div class="flex w-full">
+									<div
+										class="flex w-1/2 flex-col gap-[8px] pr-[21px]"
+									>
+										<p
+											class="font-mono text-[12px] font-normal leading-[1.1] text-muted"
+										>
+											Price
+										</p>
+										<p
+											class="font-mono text-[12px] font-normal leading-[1.1] text-white md:text-[16px] md:leading-[1.4]"
+										>
+											1.63 ETH
+										</p>
+									</div>
+									<div
+										class="flex w-1/2 flex-col items-end gap-[8px] text-right"
+									>
+										<p
+											class="font-mono text-[12px] font-normal leading-[1.1] text-muted"
+										>
+											Highest Bid
+										</p>
+										<p
+											class="font-mono text-[12px] font-normal leading-[1.1] text-white md:text-[16px] md:leading-[1.4]"
+										>
+											0.33 wETH
+										</p>
+									</div>
+								</div>
+							</div>
+						</article>
+					</div>
+				</div>
+			</section>
+		</main>
+
+		<footer
+			class="relative -mt-[2px] bg-surface py-[40px]"
+			aria-labelledby="footer-heading"
+		>
+			<h2 id="footer-heading" class="sr-only">NFT Marketplace footer</h2>
+
+			<div
+				class="mx-auto w-full px-[30px] md:max-w-[834px] md:px-[72px] lg:max-w-[987px] lg:px-0"
+			>
+				<div
+					class="flex flex-col gap-[30px] lg:flex-row lg:items-start lg:justify-between"
+				>
+					<div
+						class="flex flex-col gap-[20px] lg:w-[327px] lg:shrink-0 lg:gap-[30px]"
+					>
+						<a
+							href="index.html"
+							class="inline-flex w-fit items-center rounded-lg"
+							aria-label="NFT Marketplace — home"
+						>
+							<img
+								src="accets/img/Homepage/site/logo.svg"
+								alt="NFT Marketplace"
+								width="243"
+								height="32"
+								class="hidden h-8 w-auto lg:block"
+							/>
+							<img
+								src="accets/img/Homepage/site/logo-small.svg"
+								alt="NFT Marketplace"
+								width="183"
+								height="24"
+								class="h-6 w-auto lg:hidden"
+							/>
+						</a>
+
+						<div class="flex flex-col gap-[20px]">
+							<p
+								class="max-w-none text-[16px] font-normal leading-[1.4] text-light lg:max-w-[240px]"
+							>
+								NFT marketplace UI created with Anima for Figma.
+							</p>
+
+							<div class="flex flex-col gap-[15px]">
+								<p
+									class="text-[16px] font-normal leading-[1.4] text-light lg:leading-[18px]"
+								>
+									Join our community
+								</p>
+								<div class="flex items-center gap-[10px]">
+									<a
+										href="https://discord.com/invite/eQxkYTNxSp"
+										target="_blank"
+										rel="noopener noreferrer"
+										aria-label="NFT Marketplace on Discord"
+										class="inline-flex h-8 w-8 items-center justify-center rounded-lg"
+									>
+										<img
+											src="accets/img/Homepage/site/icon-discord.svg"
+											alt=""
+											width="32"
+											height="32"
+											class="h-8 w-8"
+										/>
+									</a>
+									<a
+										href="https://www.youtube.com/channel/UCXqr0Ca-b73rU9zcpSBJ5cw"
+										target="_blank"
+										rel="noopener noreferrer"
+										aria-label="NFT Marketplace on YouTube"
+										class="inline-flex h-8 w-8 items-center justify-center rounded-lg"
+									>
+										<img
+											src="accets/img/Homepage/site/icon-youtube.svg"
+											alt=""
+											width="32"
+											height="32"
+											class="h-8 w-8"
+										/>
+									</a>
+									<a
+										href="https://twitter.com/animaapp?lang=en"
+										target="_blank"
+										rel="noopener noreferrer"
+										aria-label="NFT Marketplace on Twitter"
+										class="inline-flex h-8 w-8 items-center justify-center rounded-lg"
+									>
+										<img
+											src="accets/img/Homepage/site/icon-twitter.svg"
+											alt=""
+											width="32"
+											height="32"
+											class="h-8 w-8"
+										/>
+									</a>
+									<a
+										href="https://www.instagram.com/animaapp/?hl=en"
+										target="_blank"
+										rel="noopener noreferrer"
+										aria-label="NFT Marketplace on Instagram"
+										class="inline-flex h-8 w-8 items-center justify-center rounded-lg"
+									>
+										<img
+											src="accets/img/Homepage/site/icon-instagram.svg"
+											alt=""
+											width="32"
+											height="32"
+											class="h-8 w-8"
+										/>
+									</a>
+								</div>
+							</div>
+						</div>
+					</div>
+
+					<nav
+						class="flex flex-col gap-[20px] lg:w-[240px] lg:shrink-0 lg:gap-[25px]"
+						aria-label="Footer navigation"
+					>
+						<h3
+							class="font-mono text-[22px] font-bold leading-[1.6] text-white"
+						>
+							Explore
+						</h3>
+						<div
+							class="flex flex-col items-start gap-[20px] text-[16px] font-normal leading-[1.4] text-light"
+						>
+							<a
+								href="Marketplace.html"
+								class="hover:text-primary"
+								>Marketplace</a
+							>
+							<a href="Rankings.html" class="hover:text-primary"
+								>Rankings</a
+							>
+							<a
+								href="ConnectWallet.html"
+								class="hover:text-primary"
+								>Connect a wallet</a
+							>
+						</div>
+					</nav>
+
+					<div
+						class="flex flex-col gap-[20px] lg:w-[420px] lg:shrink-0 lg:gap-[25px]"
+					>
+						<h3
+							class="font-mono text-[22px] font-bold leading-[1.6] text-white"
+						>
+							Join Our Weekly Digest
+						</h3>
+
+						<div class="flex flex-col gap-[20px]">
+							<p
+								class="max-w-none text-[16px] font-normal leading-[1.4] text-light lg:max-w-[330px]"
+							>
+								Get exclusive promotions &amp; updates straight
+								to your inbox.
+							</p>
+
+							<form
+								class="flex w-full flex-col gap-[16px] md:hidden"
+								action="#"
+								method="post"
+							>
+								<label for="footer-email-mobile" class="sr-only"
+									>Email address</label
+								>
+								<input
+									id="footer-email-mobile"
+									name="email"
+									type="email"
+									autocomplete="email"
+									required
+									placeholder="Enter Your Email Address"
+									class="subscribe-input h-[46px] w-full rounded-[20px] border border-muted bg-white px-[20px] text-[16px] font-normal leading-[1.4] text-ink"
+								/>
+								<button
+									type="submit"
+									class="inline-flex h-[46px] w-full items-center justify-center gap-[12px] rounded-[20px] bg-primary px-[50px] text-[16px] font-semibold leading-[1.4] text-white hover:bg-primary-dark"
+								>
+									<img
+										src="accets/img/Homepage/site/icon-envelope.svg"
+										alt=""
+										width="20"
+										height="20"
+										class="h-5 w-5"
+									/>
+									<span>Subscribe</span>
+								</button>
+							</form>
+
+							<form
+								class="hidden w-full md:block md:w-[420px]"
+								action="#"
+								method="post"
+							>
+								<div
+									class="subscribe-field flex h-[60px] items-center rounded-[20px] bg-white pl-[20px]"
+								>
+									<label for="footer-email" class="sr-only"
+										>Email address</label
+									>
+									<input
+										id="footer-email"
+										name="email"
+										type="email"
+										autocomplete="email"
+										required
+										placeholder="Enter your email here"
+										class="subscribe-input h-full min-w-0 flex-1 rounded-none border-0 bg-transparent px-0 text-[16px] font-normal leading-[1.4] text-ink"
+									/>
+									<button
+										type="submit"
+										class="inline-flex h-[60px] w-auto shrink-0 items-center justify-center rounded-[20px] bg-primary px-[50px] text-[16px] font-semibold leading-[1.4] text-white hover:bg-primary-dark"
+									>
+										Subscribe
+									</button>
+								</div>
+							</form>
+						</div>
+					</div>
+				</div>
+
+				<div
+					class="mt-[30px] border-t border-muted pt-[20px] md:mt-[49px] lg:mt-[30px]"
+				>
+					<p class="text-[12px] font-normal leading-[1.1] text-light">
+						© NFT Market. Use this template freely.
+					</p>
+				</div>
+			</div>
+		</footer>
+	</body>
+</html>

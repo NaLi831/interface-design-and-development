@@ -1,0 +1,3176 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<meta name="theme-color" content="#2B2B2B" />
+		<meta
+			name="description"
+			content="Top NFT creators on the NFT Marketplace — rankings by volume, NFTs sold and change."
+		/>
+		<title>NFT Marketplace — Rankings</title>
+
+		<link
+			rel="icon"
+			type="image/svg+xml"
+			href="accets/img/Homepage/site/logo-small.svg"
+		/>
+
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Work+Sans:wght@400;500;600;700&display=swap"
+			rel="stylesheet"
+		/>
+
+		<script src="https://cdn.tailwindcss.com"></script>
+		<script src="tailwind.config.js"></script>
+		<link rel="stylesheet" href="css/styles.css" />
+	</head>
+
+	<body class="bg-ink font-sans text-white antialiased">
+		<a class="skip-link" href="#main-content">Skip to content</a>
+
+		<header class="sticky top-0 z-50 bg-ink">
+			<div
+				class="flex h-[54px] items-center justify-between px-[30px] md:px-[50px] lg:h-[100px] lg:px-[50px]"
+			>
+				<a
+					href="index.html"
+					class="inline-flex shrink-0 items-center rounded-lg"
+					aria-label="NFT Marketplace — home"
+				>
+					<img
+						src="accets/img/Homepage/site/logo.svg"
+						alt="NFT Marketplace"
+						width="243"
+						height="32"
+						class="hidden h-8 w-auto lg:block"
+					/>
+					<img
+						src="accets/img/Homepage/site/logo-small.svg"
+						alt="NFT Marketplace"
+						width="183"
+						height="24"
+						class="h-6 w-auto lg:hidden"
+					/>
+				</a>
+
+				<!-- Desktop nav -->
+				<nav
+					class="hidden items-center justify-end gap-[10px] lg:flex"
+					aria-label="Main navigation"
+				>
+					<a
+						href="Marketplace.html"
+						class="nav-link flex h-[46px] items-center justify-center rounded-[20px] px-[20px] text-center text-[16px] font-semibold leading-[1.4] text-white"
+						aria-current="page"
+					>
+						Marketplace
+					</a>
+					<a
+						href="Rankings.html"
+						class="nav-link flex h-[46px] items-center justify-center rounded-[20px] px-[20px] text-center text-[16px] font-semibold leading-[1.4] text-white"
+						aria-current="page"
+					>
+						Rankings
+					</a>
+					<a
+						href="ConnectWallet.html"
+						class="nav-link flex h-[46px] items-center justify-center rounded-[20px] px-[20px] text-center text-[16px] font-semibold leading-[1.4] text-white"
+						aria-current="page"
+					>
+						Connect a wallet
+					</a>
+					<a
+						href="CreateAccount.html"
+						class="inline-flex h-[60px] items-center justify-center gap-[12px] rounded-[20px] bg-primary px-[30px] text-center text-[16px] font-semibold leading-[1.4] text-white hover:bg-primary-dark"
+					>
+						<img
+							src="accets/img/Homepage/site/icon-user.svg"
+							alt=""
+							width="20"
+							height="20"
+							class="h-5 w-5"
+						/>
+						<span>Sign Up</span>
+					</a>
+				</nav>
+
+				<!-- Mobile / tablet nav -->
+				<details class="mobile-nav lg:hidden">
+					<summary
+						class="flex h-[40px] w-[40px] cursor-pointer list-none items-center justify-center rounded-xl text-white hover:bg-white/10"
+						aria-label="Open navigation menu"
+					>
+						<img
+							src="accets/img/Homepage/site/icon-menu.svg"
+							alt=""
+							width="24"
+							height="24"
+							class="h-6 w-6"
+						/>
+					</summary>
+
+					<nav
+						class="absolute right-[15px] top-[52px] w-[calc(100vw-30px)] max-w-[360px] rounded-[20px] border border-white/5 bg-surface p-[20px] shadow-menu"
+						aria-label="Mobile navigation"
+					>
+						<div class="flex flex-col gap-[4px]">
+							<a
+								href="Marketplace.html"
+								class="mobile-menu-link"
+								aria-current="page"
+								>Marketplace</a
+							>
+							<a
+								href="Rankings.html"
+								class="mobile-menu-link"
+								aria-current="page"
+								>Rankings</a
+							>
+							<a
+								href="ConnectWallet.html"
+								class="mobile-menu-link"
+								aria-current="page"
+								>Connect a wallet</a
+							>
+							<a
+								href="CreateAccount.html"
+								class="mt-[12px] inline-flex h-[52px] w-full items-center justify-center gap-[12px] rounded-[20px] bg-primary px-[30px] text-[16px] font-semibold leading-[1.4] text-white hover:bg-primary-dark"
+							>
+								<img
+									src="accets/img/Homepage/site/icon-user.svg"
+									alt=""
+									width="20"
+									height="20"
+									class="h-5 w-5"
+								/>
+								<span>Sign Up</span>
+							</a>
+						</div>
+					</nav>
+				</details>
+			</div>
+		</header>
+
+		<main id="main-content">
+			<section
+				class="bg-ink py-[30px] md:py-[40px] lg:py-[80px]"
+				aria-labelledby="rankings-title"
+			>
+				<div
+					class="site-container flex flex-col gap-[10px] md:gap-[20px]"
+				>
+					<h1
+						id="rankings-title"
+						class="text-[28px] font-semibold leading-[1.4] text-white md:text-[38px] md:leading-[1.2] lg:text-[51px] lg:leading-[1.1]"
+					>
+						Top Creators
+					</h1>
+					<p
+						class="text-[16px] font-normal leading-[1.4] text-white lg:text-[22px] lg:leading-[1.6]"
+					>
+						Check out top ranking NFT artists on the NFT
+						Marketplace.
+					</p>
+				</div>
+			</section>
+
+			<section class="bg-ink" aria-label="Ranking period">
+				<div
+					class="mx-auto w-full px-[30px] md:max-w-[834px] md:px-[77px] lg:max-w-[1050px] lg:px-0"
+				>
+					<div
+						class="flex h-[60px]"
+						role="tablist"
+						aria-label="Ranking period"
+					>
+						<a
+							href="#today"
+							role="tab"
+							aria-selected="true"
+							class="flex h-[60px] flex-1 items-center justify-center gap-[16px] whitespace-nowrap border-b-2 border-muted text-white px-[10px] text-[16px] font-semibold leading-[1.4] md:px-[30px] lg:text-[22px]"
+						>
+							<span class="md:hidden">1d</span
+							><span class="hidden md:inline">Today</span>
+						</a>
+						<a
+							href="#this-week"
+							role="tab"
+							aria-selected="false"
+							class="flex h-[60px] flex-1 items-center justify-center gap-[16px] whitespace-nowrap border-b-2 border-transparent text-muted px-[10px] text-[16px] font-semibold leading-[1.4] md:px-[30px] lg:text-[22px]"
+						>
+							<span class="md:hidden">7d</span
+							><span class="hidden md:inline">This Week</span>
+						</a>
+						<a
+							href="#this-month"
+							role="tab"
+							aria-selected="false"
+							class="flex h-[60px] flex-1 items-center justify-center gap-[16px] whitespace-nowrap border-b-2 border-transparent text-muted px-[10px] text-[16px] font-semibold leading-[1.4] md:px-[30px] lg:text-[22px]"
+						>
+							<span class="md:hidden">30d</span
+							><span class="hidden md:inline">This Month</span>
+						</a>
+						<a
+							href="#all-time"
+							role="tab"
+							aria-selected="false"
+							class="flex h-[60px] flex-1 items-center justify-center gap-[16px] whitespace-nowrap border-b-2 border-transparent text-muted px-[10px] text-[16px] font-semibold leading-[1.4] md:px-[30px] lg:text-[22px]"
+						>
+							<span>All Time</span>
+						</a>
+					</div>
+				</div>
+			</section>
+
+			<section
+				class="bg-ink py-[40px]"
+				aria-labelledby="ranking-list-title"
+			>
+				<h2 id="ranking-list-title" class="sr-only">
+					Top creators ranking
+				</h2>
+				<div class="site-container">
+					<div class="hidden flex-col gap-[20px] lg:flex">
+						<div
+							class="flex items-center justify-between rounded-[20px] border border-surface px-[20px] py-[12px]"
+						>
+							<div class="flex flex-1 items-center gap-[20px]">
+								<span
+									class="w-[30px] shrink-0 text-center font-mono text-[16px] font-normal leading-[1.4] text-muted"
+									>#</span
+								>
+								<span
+									class="font-mono text-[16px] font-normal leading-[1.4] text-muted"
+									>Artist</span
+								>
+							</div>
+							<div
+								class="flex shrink-0 items-center justify-end gap-[20px]"
+							>
+								<span
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-muted"
+									>Change</span
+								>
+								<span
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-muted"
+									>NFTs Sold</span
+								>
+								<span
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-muted"
+									>Volume</span
+								>
+							</div>
+						</div>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[84px] items-center justify-between rounded-[20px] bg-surface px-[20px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[20px]"
+							>
+								<span
+									class="flex h-[30px] w-[30px] shrink-0 items-center justify-center rounded-[20px] bg-ink font-mono text-[16px] font-normal leading-[1.4] text-muted"
+								>
+									1
+								</span>
+								<div
+									class="flex min-w-0 items-center gap-[20px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-01.png"
+										alt=""
+										width="60"
+										height="60"
+										class="h-[60px] w-[60px] shrink-0"
+									/>
+									<h3
+										class="truncate text-[22px] font-semibold leading-[1.4] text-white"
+									>
+										Jaydon Ekstrom Bothman
+									</h3>
+								</div>
+							</div>
+							<div
+								class="flex shrink-0 items-center justify-end gap-[20px]"
+							>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-jade"
+								>
+									+1.41%
+								</p>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									602
+								</p>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									12.4 ETH
+								</p>
+							</div>
+						</a>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[84px] items-center justify-between rounded-[20px] bg-surface px-[20px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[20px]"
+							>
+								<span
+									class="flex h-[30px] w-[30px] shrink-0 items-center justify-center rounded-[20px] bg-ink font-mono text-[16px] font-normal leading-[1.4] text-muted"
+								>
+									2
+								</span>
+								<div
+									class="flex min-w-0 items-center gap-[20px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-02.png"
+										alt=""
+										width="60"
+										height="60"
+										class="h-[60px] w-[60px] shrink-0"
+									/>
+									<h3
+										class="truncate text-[22px] font-semibold leading-[1.4] text-white"
+									>
+										Ruben Carder
+									</h3>
+								</div>
+							</div>
+							<div
+								class="flex shrink-0 items-center justify-end gap-[20px]"
+							>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-jade"
+								>
+									+1.41%
+								</p>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									602
+								</p>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									12.4 ETH
+								</p>
+							</div>
+						</a>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[84px] items-center justify-between rounded-[20px] bg-surface px-[20px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[20px]"
+							>
+								<span
+									class="flex h-[30px] w-[30px] shrink-0 items-center justify-center rounded-[20px] bg-ink font-mono text-[16px] font-normal leading-[1.4] text-muted"
+								>
+									3
+								</span>
+								<div
+									class="flex min-w-0 items-center gap-[20px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-03.png"
+										alt=""
+										width="60"
+										height="60"
+										class="h-[60px] w-[60px] shrink-0"
+									/>
+									<h3
+										class="truncate text-[22px] font-semibold leading-[1.4] text-white"
+									>
+										Alfredo Septimus
+									</h3>
+								</div>
+							</div>
+							<div
+								class="flex shrink-0 items-center justify-end gap-[20px]"
+							>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-jade"
+								>
+									+1.41%
+								</p>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									602
+								</p>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									12.4 ETH
+								</p>
+							</div>
+						</a>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[84px] items-center justify-between rounded-[20px] bg-surface px-[20px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[20px]"
+							>
+								<span
+									class="flex h-[30px] w-[30px] shrink-0 items-center justify-center rounded-[20px] bg-ink font-mono text-[16px] font-normal leading-[1.4] text-muted"
+								>
+									4
+								</span>
+								<div
+									class="flex min-w-0 items-center gap-[20px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-04.png"
+										alt=""
+										width="60"
+										height="60"
+										class="h-[60px] w-[60px] shrink-0"
+									/>
+									<h3
+										class="truncate text-[22px] font-semibold leading-[1.4] text-white"
+									>
+										Davis Franci
+									</h3>
+								</div>
+							</div>
+							<div
+								class="flex shrink-0 items-center justify-end gap-[20px]"
+							>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-jade"
+								>
+									+1.41%
+								</p>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									602
+								</p>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									12.4 ETH
+								</p>
+							</div>
+						</a>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[84px] items-center justify-between rounded-[20px] bg-surface px-[20px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[20px]"
+							>
+								<span
+									class="flex h-[30px] w-[30px] shrink-0 items-center justify-center rounded-[20px] bg-ink font-mono text-[16px] font-normal leading-[1.4] text-muted"
+								>
+									5
+								</span>
+								<div
+									class="flex min-w-0 items-center gap-[20px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-05.png"
+										alt=""
+										width="60"
+										height="60"
+										class="h-[60px] w-[60px] shrink-0"
+									/>
+									<h3
+										class="truncate text-[22px] font-semibold leading-[1.4] text-white"
+									>
+										Livia Rosser
+									</h3>
+								</div>
+							</div>
+							<div
+								class="flex shrink-0 items-center justify-end gap-[20px]"
+							>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-jade"
+								>
+									+1.41%
+								</p>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									602
+								</p>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									12.4 ETH
+								</p>
+							</div>
+						</a>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[84px] items-center justify-between rounded-[20px] bg-surface px-[20px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[20px]"
+							>
+								<span
+									class="flex h-[30px] w-[30px] shrink-0 items-center justify-center rounded-[20px] bg-ink font-mono text-[16px] font-normal leading-[1.4] text-muted"
+								>
+									6
+								</span>
+								<div
+									class="flex min-w-0 items-center gap-[20px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-06.png"
+										alt=""
+										width="60"
+										height="60"
+										class="h-[60px] w-[60px] shrink-0"
+									/>
+									<h3
+										class="truncate text-[22px] font-semibold leading-[1.4] text-white"
+									>
+										Kianna Donin
+									</h3>
+								</div>
+							</div>
+							<div
+								class="flex shrink-0 items-center justify-end gap-[20px]"
+							>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-jade"
+								>
+									+1.41%
+								</p>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									602
+								</p>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									12.4 ETH
+								</p>
+							</div>
+						</a>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[84px] items-center justify-between rounded-[20px] bg-surface px-[20px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[20px]"
+							>
+								<span
+									class="flex h-[30px] w-[30px] shrink-0 items-center justify-center rounded-[20px] bg-ink font-mono text-[16px] font-normal leading-[1.4] text-muted"
+								>
+									7
+								</span>
+								<div
+									class="flex min-w-0 items-center gap-[20px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-07.png"
+										alt=""
+										width="60"
+										height="60"
+										class="h-[60px] w-[60px] shrink-0"
+									/>
+									<h3
+										class="truncate text-[22px] font-semibold leading-[1.4] text-white"
+									>
+										Phillip Lipshutz
+									</h3>
+								</div>
+							</div>
+							<div
+								class="flex shrink-0 items-center justify-end gap-[20px]"
+							>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-jade"
+								>
+									+1.41%
+								</p>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									602
+								</p>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									12.4 ETH
+								</p>
+							</div>
+						</a>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[84px] items-center justify-between rounded-[20px] bg-surface px-[20px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[20px]"
+							>
+								<span
+									class="flex h-[30px] w-[30px] shrink-0 items-center justify-center rounded-[20px] bg-ink font-mono text-[16px] font-normal leading-[1.4] text-muted"
+								>
+									8
+								</span>
+								<div
+									class="flex min-w-0 items-center gap-[20px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-08.png"
+										alt=""
+										width="60"
+										height="60"
+										class="h-[60px] w-[60px] shrink-0"
+									/>
+									<h3
+										class="truncate text-[22px] font-semibold leading-[1.4] text-white"
+									>
+										Maria Rosser
+									</h3>
+								</div>
+							</div>
+							<div
+								class="flex shrink-0 items-center justify-end gap-[20px]"
+							>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-jade"
+								>
+									+1.41%
+								</p>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									602
+								</p>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									12.4 ETH
+								</p>
+							</div>
+						</a>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[84px] items-center justify-between rounded-[20px] bg-surface px-[20px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[20px]"
+							>
+								<span
+									class="flex h-[30px] w-[30px] shrink-0 items-center justify-center rounded-[20px] bg-ink font-mono text-[16px] font-normal leading-[1.4] text-muted"
+								>
+									9
+								</span>
+								<div
+									class="flex min-w-0 items-center gap-[20px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-09.png"
+										alt=""
+										width="60"
+										height="60"
+										class="h-[60px] w-[60px] shrink-0"
+									/>
+									<h3
+										class="truncate text-[22px] font-semibold leading-[1.4] text-white"
+									>
+										Kianna Stanton
+									</h3>
+								</div>
+							</div>
+							<div
+								class="flex shrink-0 items-center justify-end gap-[20px]"
+							>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-jade"
+								>
+									+1.41%
+								</p>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									602
+								</p>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									12.4 ETH
+								</p>
+							</div>
+						</a>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[84px] items-center justify-between rounded-[20px] bg-surface px-[20px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[20px]"
+							>
+								<span
+									class="flex h-[30px] w-[30px] shrink-0 items-center justify-center rounded-[20px] bg-ink font-mono text-[16px] font-normal leading-[1.4] text-muted"
+								>
+									10
+								</span>
+								<div
+									class="flex min-w-0 items-center gap-[20px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-10.png"
+										alt=""
+										width="60"
+										height="60"
+										class="h-[60px] w-[60px] shrink-0"
+									/>
+									<h3
+										class="truncate text-[22px] font-semibold leading-[1.4] text-white"
+									>
+										Angel Lubin
+									</h3>
+								</div>
+							</div>
+							<div
+								class="flex shrink-0 items-center justify-end gap-[20px]"
+							>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-jade"
+								>
+									+1.41%
+								</p>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									602
+								</p>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									12.4 ETH
+								</p>
+							</div>
+						</a>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[84px] items-center justify-between rounded-[20px] bg-surface px-[20px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[20px]"
+							>
+								<span
+									class="flex h-[30px] w-[30px] shrink-0 items-center justify-center rounded-[20px] bg-ink font-mono text-[16px] font-normal leading-[1.4] text-muted"
+								>
+									11
+								</span>
+								<div
+									class="flex min-w-0 items-center gap-[20px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-11.png"
+										alt=""
+										width="60"
+										height="60"
+										class="h-[60px] w-[60px] shrink-0"
+									/>
+									<h3
+										class="truncate text-[22px] font-semibold leading-[1.4] text-white"
+									>
+										Allison Torff
+									</h3>
+								</div>
+							</div>
+							<div
+								class="flex shrink-0 items-center justify-end gap-[20px]"
+							>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-jade"
+								>
+									+1.41%
+								</p>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									602
+								</p>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									12.4 ETH
+								</p>
+							</div>
+						</a>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[84px] items-center justify-between rounded-[20px] bg-surface px-[20px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[20px]"
+							>
+								<span
+									class="flex h-[30px] w-[30px] shrink-0 items-center justify-center rounded-[20px] bg-ink font-mono text-[16px] font-normal leading-[1.4] text-muted"
+								>
+									12
+								</span>
+								<div
+									class="flex min-w-0 items-center gap-[20px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-12.png"
+										alt=""
+										width="60"
+										height="60"
+										class="h-[60px] w-[60px] shrink-0"
+									/>
+									<h3
+										class="truncate text-[22px] font-semibold leading-[1.4] text-white"
+									>
+										Davis Workman
+									</h3>
+								</div>
+							</div>
+							<div
+								class="flex shrink-0 items-center justify-end gap-[20px]"
+							>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-jade"
+								>
+									+1.41%
+								</p>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									602
+								</p>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									12.4 ETH
+								</p>
+							</div>
+						</a>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[84px] items-center justify-between rounded-[20px] bg-surface px-[20px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[20px]"
+							>
+								<span
+									class="flex h-[30px] w-[30px] shrink-0 items-center justify-center rounded-[20px] bg-ink font-mono text-[16px] font-normal leading-[1.4] text-muted"
+								>
+									13
+								</span>
+								<div
+									class="flex min-w-0 items-center gap-[20px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-13.png"
+										alt=""
+										width="60"
+										height="60"
+										class="h-[60px] w-[60px] shrink-0"
+									/>
+									<h3
+										class="truncate text-[22px] font-semibold leading-[1.4] text-white"
+									>
+										Lindsey Lipshutz
+									</h3>
+								</div>
+							</div>
+							<div
+								class="flex shrink-0 items-center justify-end gap-[20px]"
+							>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-jade"
+								>
+									+1.41%
+								</p>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									602
+								</p>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									12.4 ETH
+								</p>
+							</div>
+						</a>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[84px] items-center justify-between rounded-[20px] bg-surface px-[20px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[20px]"
+							>
+								<span
+									class="flex h-[30px] w-[30px] shrink-0 items-center justify-center rounded-[20px] bg-ink font-mono text-[16px] font-normal leading-[1.4] text-muted"
+								>
+									14
+								</span>
+								<div
+									class="flex min-w-0 items-center gap-[20px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-14.png"
+										alt=""
+										width="60"
+										height="60"
+										class="h-[60px] w-[60px] shrink-0"
+									/>
+									<h3
+										class="truncate text-[22px] font-semibold leading-[1.4] text-white"
+									>
+										Randy Carder
+									</h3>
+								</div>
+							</div>
+							<div
+								class="flex shrink-0 items-center justify-end gap-[20px]"
+							>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-jade"
+								>
+									+1.41%
+								</p>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									602
+								</p>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									12.4 ETH
+								</p>
+							</div>
+						</a>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[84px] items-center justify-between rounded-[20px] bg-surface px-[20px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[20px]"
+							>
+								<span
+									class="flex h-[30px] w-[30px] shrink-0 items-center justify-center rounded-[20px] bg-ink font-mono text-[16px] font-normal leading-[1.4] text-muted"
+								>
+									15
+								</span>
+								<div
+									class="flex min-w-0 items-center gap-[20px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-15.png"
+										alt=""
+										width="60"
+										height="60"
+										class="h-[60px] w-[60px] shrink-0"
+									/>
+									<h3
+										class="truncate text-[22px] font-semibold leading-[1.4] text-white"
+									>
+										Lydia Culhane
+									</h3>
+								</div>
+							</div>
+							<div
+								class="flex shrink-0 items-center justify-end gap-[20px]"
+							>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-jade"
+								>
+									+1.41%
+								</p>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									602
+								</p>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									12.4 ETH
+								</p>
+							</div>
+						</a>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[84px] items-center justify-between rounded-[20px] bg-surface px-[20px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[20px]"
+							>
+								<span
+									class="flex h-[30px] w-[30px] shrink-0 items-center justify-center rounded-[20px] bg-ink font-mono text-[16px] font-normal leading-[1.4] text-muted"
+								>
+									16
+								</span>
+								<div
+									class="flex min-w-0 items-center gap-[20px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-16.png"
+										alt=""
+										width="60"
+										height="60"
+										class="h-[60px] w-[60px] shrink-0"
+									/>
+									<h3
+										class="truncate text-[22px] font-semibold leading-[1.4] text-white"
+									>
+										Rayna Bator
+									</h3>
+								</div>
+							</div>
+							<div
+								class="flex shrink-0 items-center justify-end gap-[20px]"
+							>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-jade"
+								>
+									+1.41%
+								</p>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									602
+								</p>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									12.4 ETH
+								</p>
+							</div>
+						</a>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[84px] items-center justify-between rounded-[20px] bg-surface px-[20px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[20px]"
+							>
+								<span
+									class="flex h-[30px] w-[30px] shrink-0 items-center justify-center rounded-[20px] bg-ink font-mono text-[16px] font-normal leading-[1.4] text-muted"
+								>
+									17
+								</span>
+								<div
+									class="flex min-w-0 items-center gap-[20px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-17.png"
+										alt=""
+										width="60"
+										height="60"
+										class="h-[60px] w-[60px] shrink-0"
+									/>
+									<h3
+										class="truncate text-[22px] font-semibold leading-[1.4] text-white"
+									>
+										Jocelyn Westervelt
+									</h3>
+								</div>
+							</div>
+							<div
+								class="flex shrink-0 items-center justify-end gap-[20px]"
+							>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-jade"
+								>
+									+1.41%
+								</p>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									602
+								</p>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									12.4 ETH
+								</p>
+							</div>
+						</a>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[84px] items-center justify-between rounded-[20px] bg-surface px-[20px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[20px]"
+							>
+								<span
+									class="flex h-[30px] w-[30px] shrink-0 items-center justify-center rounded-[20px] bg-ink font-mono text-[16px] font-normal leading-[1.4] text-muted"
+								>
+									18
+								</span>
+								<div
+									class="flex min-w-0 items-center gap-[20px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-18.png"
+										alt=""
+										width="60"
+										height="60"
+										class="h-[60px] w-[60px] shrink-0"
+									/>
+									<h3
+										class="truncate text-[22px] font-semibold leading-[1.4] text-white"
+									>
+										Marilyn Torff
+									</h3>
+								</div>
+							</div>
+							<div
+								class="flex shrink-0 items-center justify-end gap-[20px]"
+							>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-jade"
+								>
+									+1.41%
+								</p>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									602
+								</p>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									12.4 ETH
+								</p>
+							</div>
+						</a>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[84px] items-center justify-between rounded-[20px] bg-surface px-[20px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[20px]"
+							>
+								<span
+									class="flex h-[30px] w-[30px] shrink-0 items-center justify-center rounded-[20px] bg-ink font-mono text-[16px] font-normal leading-[1.4] text-muted"
+								>
+									19
+								</span>
+								<div
+									class="flex min-w-0 items-center gap-[20px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-19.png"
+										alt=""
+										width="60"
+										height="60"
+										class="h-[60px] w-[60px] shrink-0"
+									/>
+									<h3
+										class="truncate text-[22px] font-semibold leading-[1.4] text-white"
+									>
+										Skylar Levin
+									</h3>
+								</div>
+							</div>
+							<div
+								class="flex shrink-0 items-center justify-end gap-[20px]"
+							>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-jade"
+								>
+									+1.41%
+								</p>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									602
+								</p>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									12.4 ETH
+								</p>
+							</div>
+						</a>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[84px] items-center justify-between rounded-[20px] bg-surface px-[20px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[20px]"
+							>
+								<span
+									class="flex h-[30px] w-[30px] shrink-0 items-center justify-center rounded-[20px] bg-ink font-mono text-[16px] font-normal leading-[1.4] text-muted"
+								>
+									20
+								</span>
+								<div
+									class="flex min-w-0 items-center gap-[20px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-20.png"
+										alt=""
+										width="60"
+										height="60"
+										class="h-[60px] w-[60px] shrink-0"
+									/>
+									<h3
+										class="truncate text-[22px] font-semibold leading-[1.4] text-white"
+									>
+										Terry Dorwart
+									</h3>
+								</div>
+							</div>
+							<div
+								class="flex shrink-0 items-center justify-end gap-[20px]"
+							>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-jade"
+								>
+									+1.41%
+								</p>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									602
+								</p>
+								<p
+									class="w-[160px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									12.4 ETH
+								</p>
+							</div>
+						</a>
+					</div>
+
+					<div class="hidden flex-col gap-[20px] md:flex lg:hidden">
+						<div
+							class="flex items-center justify-between rounded-[20px] border border-surface px-[20px] py-[12px]"
+						>
+							<div class="flex flex-1 items-center gap-[20px]">
+								<span
+									class="w-[30px] shrink-0 text-center font-mono text-[16px] font-normal leading-[1.4] text-muted"
+									>#</span
+								>
+								<span
+									class="font-mono text-[16px] font-normal leading-[1.4] text-muted"
+									>Artist</span
+								>
+							</div>
+							<div
+								class="flex shrink-0 items-center justify-end gap-[20px]"
+							>
+								<span
+									class="w-[100px] font-mono text-[16px] font-normal leading-[1.4] text-muted"
+									>Change</span
+								>
+								<span
+									class="w-[100px] font-mono text-[16px] font-normal leading-[1.4] text-muted"
+									>Volume</span
+								>
+							</div>
+						</div>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[60px] items-center justify-between rounded-[20px] bg-surface px-[20px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[20px]"
+							>
+								<span
+									class="w-[24px] shrink-0 text-center font-mono text-[16px] font-normal leading-[1.4] text-muted"
+								>
+									1
+								</span>
+								<div
+									class="flex min-w-0 items-center gap-[12px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-01.png"
+										alt=""
+										width="24"
+										height="24"
+										class="h-6 w-6 shrink-0"
+									/>
+									<h3
+										class="truncate text-[22px] font-semibold leading-[1.4] text-white"
+									>
+										Marcus Saris
+									</h3>
+								</div>
+							</div>
+							<div
+								class="flex shrink-0 items-center justify-end gap-[20px]"
+							>
+								<p
+									class="w-[100px] font-mono text-[16px] font-normal leading-[1.4] text-jade"
+								>
+									+1.41%
+								</p>
+								<p
+									class="w-[100px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									12.4 ETH
+								</p>
+							</div>
+						</a>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[60px] items-center justify-between rounded-[20px] bg-surface px-[20px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[20px]"
+							>
+								<span
+									class="w-[24px] shrink-0 text-center font-mono text-[16px] font-normal leading-[1.4] text-muted"
+								>
+									2
+								</span>
+								<div
+									class="flex min-w-0 items-center gap-[12px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-02.png"
+										alt=""
+										width="24"
+										height="24"
+										class="h-6 w-6 shrink-0"
+									/>
+									<h3
+										class="truncate text-[22px] font-semibold leading-[1.4] text-white"
+									>
+										Alfonso Bator
+									</h3>
+								</div>
+							</div>
+							<div
+								class="flex shrink-0 items-center justify-end gap-[20px]"
+							>
+								<p
+									class="w-[100px] font-mono text-[16px] font-normal leading-[1.4] text-jade"
+								>
+									+1.41%
+								</p>
+								<p
+									class="w-[100px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									12.4 ETH
+								</p>
+							</div>
+						</a>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[60px] items-center justify-between rounded-[20px] bg-surface px-[20px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[20px]"
+							>
+								<span
+									class="w-[24px] shrink-0 text-center font-mono text-[16px] font-normal leading-[1.4] text-muted"
+								>
+									3
+								</span>
+								<div
+									class="flex min-w-0 items-center gap-[12px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-03.png"
+										alt=""
+										width="24"
+										height="24"
+										class="h-6 w-6 shrink-0"
+									/>
+									<h3
+										class="truncate text-[22px] font-semibold leading-[1.4] text-white"
+									>
+										Nolan Mango
+									</h3>
+								</div>
+							</div>
+							<div
+								class="flex shrink-0 items-center justify-end gap-[20px]"
+							>
+								<p
+									class="w-[100px] font-mono text-[16px] font-normal leading-[1.4] text-jade"
+								>
+									+1.41%
+								</p>
+								<p
+									class="w-[100px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									12.4 ETH
+								</p>
+							</div>
+						</a>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[60px] items-center justify-between rounded-[20px] bg-surface px-[20px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[20px]"
+							>
+								<span
+									class="w-[24px] shrink-0 text-center font-mono text-[16px] font-normal leading-[1.4] text-muted"
+								>
+									4
+								</span>
+								<div
+									class="flex min-w-0 items-center gap-[12px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-04.png"
+										alt=""
+										width="24"
+										height="24"
+										class="h-6 w-6 shrink-0"
+									/>
+									<h3
+										class="truncate text-[22px] font-semibold leading-[1.4] text-white"
+									>
+										Nolan Mango
+									</h3>
+								</div>
+							</div>
+							<div
+								class="flex shrink-0 items-center justify-end gap-[20px]"
+							>
+								<p
+									class="w-[100px] font-mono text-[16px] font-normal leading-[1.4] text-jade"
+								>
+									+1.41%
+								</p>
+								<p
+									class="w-[100px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									12.4 ETH
+								</p>
+							</div>
+						</a>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[60px] items-center justify-between rounded-[20px] bg-surface px-[20px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[20px]"
+							>
+								<span
+									class="w-[24px] shrink-0 text-center font-mono text-[16px] font-normal leading-[1.4] text-muted"
+								>
+									5
+								</span>
+								<div
+									class="flex min-w-0 items-center gap-[12px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-05.png"
+										alt=""
+										width="24"
+										height="24"
+										class="h-6 w-6 shrink-0"
+									/>
+									<h3
+										class="truncate text-[22px] font-semibold leading-[1.4] text-white"
+									>
+										Miracle Gouse
+									</h3>
+								</div>
+							</div>
+							<div
+								class="flex shrink-0 items-center justify-end gap-[20px]"
+							>
+								<p
+									class="w-[100px] font-mono text-[16px] font-normal leading-[1.4] text-jade"
+								>
+									+1.41%
+								</p>
+								<p
+									class="w-[100px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									12.4 ETH
+								</p>
+							</div>
+						</a>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[60px] items-center justify-between rounded-[20px] bg-surface px-[20px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[20px]"
+							>
+								<span
+									class="w-[24px] shrink-0 text-center font-mono text-[16px] font-normal leading-[1.4] text-muted"
+								>
+									6
+								</span>
+								<div
+									class="flex min-w-0 items-center gap-[12px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-06.png"
+										alt=""
+										width="24"
+										height="24"
+										class="h-6 w-6 shrink-0"
+									/>
+									<h3
+										class="truncate text-[22px] font-semibold leading-[1.4] text-white"
+									>
+										Alena Septimus
+									</h3>
+								</div>
+							</div>
+							<div
+								class="flex shrink-0 items-center justify-end gap-[20px]"
+							>
+								<p
+									class="w-[100px] font-mono text-[16px] font-normal leading-[1.4] text-jade"
+								>
+									+1.41%
+								</p>
+								<p
+									class="w-[100px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									12.4 ETH
+								</p>
+							</div>
+						</a>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[60px] items-center justify-between rounded-[20px] bg-surface px-[20px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[20px]"
+							>
+								<span
+									class="w-[24px] shrink-0 text-center font-mono text-[16px] font-normal leading-[1.4] text-muted"
+								>
+									7
+								</span>
+								<div
+									class="flex min-w-0 items-center gap-[12px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-07.png"
+										alt=""
+										width="24"
+										height="24"
+										class="h-6 w-6 shrink-0"
+									/>
+									<h3
+										class="truncate text-[22px] font-semibold leading-[1.4] text-white"
+									>
+										Desirae Lipshutz
+									</h3>
+								</div>
+							</div>
+							<div
+								class="flex shrink-0 items-center justify-end gap-[20px]"
+							>
+								<p
+									class="w-[100px] font-mono text-[16px] font-normal leading-[1.4] text-jade"
+								>
+									+1.41%
+								</p>
+								<p
+									class="w-[100px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									12.4 ETH
+								</p>
+							</div>
+						</a>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[60px] items-center justify-between rounded-[20px] bg-surface px-[20px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[20px]"
+							>
+								<span
+									class="w-[24px] shrink-0 text-center font-mono text-[16px] font-normal leading-[1.4] text-muted"
+								>
+									8
+								</span>
+								<div
+									class="flex min-w-0 items-center gap-[12px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-08.png"
+										alt=""
+										width="24"
+										height="24"
+										class="h-6 w-6 shrink-0"
+									/>
+									<h3
+										class="truncate text-[22px] font-semibold leading-[1.4] text-white"
+									>
+										Paityn Kenter
+									</h3>
+								</div>
+							</div>
+							<div
+								class="flex shrink-0 items-center justify-end gap-[20px]"
+							>
+								<p
+									class="w-[100px] font-mono text-[16px] font-normal leading-[1.4] text-jade"
+								>
+									+1.41%
+								</p>
+								<p
+									class="w-[100px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									12.4 ETH
+								</p>
+							</div>
+						</a>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[60px] items-center justify-between rounded-[20px] bg-surface px-[20px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[20px]"
+							>
+								<span
+									class="w-[24px] shrink-0 text-center font-mono text-[16px] font-normal leading-[1.4] text-muted"
+								>
+									9
+								</span>
+								<div
+									class="flex min-w-0 items-center gap-[12px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-09.png"
+										alt=""
+										width="24"
+										height="24"
+										class="h-6 w-6 shrink-0"
+									/>
+									<h3
+										class="truncate text-[22px] font-semibold leading-[1.4] text-white"
+									>
+										Alena Vaccaro
+									</h3>
+								</div>
+							</div>
+							<div
+								class="flex shrink-0 items-center justify-end gap-[20px]"
+							>
+								<p
+									class="w-[100px] font-mono text-[16px] font-normal leading-[1.4] text-jade"
+								>
+									+1.41%
+								</p>
+								<p
+									class="w-[100px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									12.4 ETH
+								</p>
+							</div>
+						</a>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[60px] items-center justify-between rounded-[20px] bg-surface px-[20px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[20px]"
+							>
+								<span
+									class="w-[24px] shrink-0 text-center font-mono text-[16px] font-normal leading-[1.4] text-muted"
+								>
+									10
+								</span>
+								<div
+									class="flex min-w-0 items-center gap-[12px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-10.png"
+										alt=""
+										width="24"
+										height="24"
+										class="h-6 w-6 shrink-0"
+									/>
+									<h3
+										class="truncate text-[22px] font-semibold leading-[1.4] text-white"
+									>
+										Randy Carder
+									</h3>
+								</div>
+							</div>
+							<div
+								class="flex shrink-0 items-center justify-end gap-[20px]"
+							>
+								<p
+									class="w-[100px] font-mono text-[16px] font-normal leading-[1.4] text-jade"
+								>
+									+1.41%
+								</p>
+								<p
+									class="w-[100px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									12.4 ETH
+								</p>
+							</div>
+						</a>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[60px] items-center justify-between rounded-[20px] bg-surface px-[20px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[20px]"
+							>
+								<span
+									class="w-[24px] shrink-0 text-center font-mono text-[16px] font-normal leading-[1.4] text-muted"
+								>
+									11
+								</span>
+								<div
+									class="flex min-w-0 items-center gap-[12px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-11.png"
+										alt=""
+										width="24"
+										height="24"
+										class="h-6 w-6 shrink-0"
+									/>
+									<h3
+										class="truncate text-[22px] font-semibold leading-[1.4] text-white"
+									>
+										Hanna Culhane
+									</h3>
+								</div>
+							</div>
+							<div
+								class="flex shrink-0 items-center justify-end gap-[20px]"
+							>
+								<p
+									class="w-[100px] font-mono text-[16px] font-normal leading-[1.4] text-jade"
+								>
+									+1.41%
+								</p>
+								<p
+									class="w-[100px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									12.4 ETH
+								</p>
+							</div>
+						</a>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[60px] items-center justify-between rounded-[20px] bg-surface px-[20px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[20px]"
+							>
+								<span
+									class="w-[24px] shrink-0 text-center font-mono text-[16px] font-normal leading-[1.4] text-muted"
+								>
+									12
+								</span>
+								<div
+									class="flex min-w-0 items-center gap-[12px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-12.png"
+										alt=""
+										width="24"
+										height="24"
+										class="h-6 w-6 shrink-0"
+									/>
+									<h3
+										class="truncate text-[22px] font-semibold leading-[1.4] text-white"
+									>
+										Jocelyn Workman
+									</h3>
+								</div>
+							</div>
+							<div
+								class="flex shrink-0 items-center justify-end gap-[20px]"
+							>
+								<p
+									class="w-[100px] font-mono text-[16px] font-normal leading-[1.4] text-jade"
+								>
+									+1.41%
+								</p>
+								<p
+									class="w-[100px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									12.4 ETH
+								</p>
+							</div>
+						</a>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[60px] items-center justify-between rounded-[20px] bg-surface px-[20px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[20px]"
+							>
+								<span
+									class="w-[24px] shrink-0 text-center font-mono text-[16px] font-normal leading-[1.4] text-muted"
+								>
+									13
+								</span>
+								<div
+									class="flex min-w-0 items-center gap-[12px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-13.png"
+										alt=""
+										width="24"
+										height="24"
+										class="h-6 w-6 shrink-0"
+									/>
+									<h3
+										class="truncate text-[22px] font-semibold leading-[1.4] text-white"
+									>
+										Desirae Septimus
+									</h3>
+								</div>
+							</div>
+							<div
+								class="flex shrink-0 items-center justify-end gap-[20px]"
+							>
+								<p
+									class="w-[100px] font-mono text-[16px] font-normal leading-[1.4] text-jade"
+								>
+									+1.41%
+								</p>
+								<p
+									class="w-[100px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									12.4 ETH
+								</p>
+							</div>
+						</a>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[60px] items-center justify-between rounded-[20px] bg-surface px-[20px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[20px]"
+							>
+								<span
+									class="w-[24px] shrink-0 text-center font-mono text-[16px] font-normal leading-[1.4] text-muted"
+								>
+									14
+								</span>
+								<div
+									class="flex min-w-0 items-center gap-[12px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-14.png"
+										alt=""
+										width="24"
+										height="24"
+										class="h-6 w-6 shrink-0"
+									/>
+									<h3
+										class="truncate text-[22px] font-semibold leading-[1.4] text-white"
+									>
+										Ahmad Franci
+									</h3>
+								</div>
+							</div>
+							<div
+								class="flex shrink-0 items-center justify-end gap-[20px]"
+							>
+								<p
+									class="w-[100px] font-mono text-[16px] font-normal leading-[1.4] text-jade"
+								>
+									+1.41%
+								</p>
+								<p
+									class="w-[100px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									12.4 ETH
+								</p>
+							</div>
+						</a>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[60px] items-center justify-between rounded-[20px] bg-surface px-[20px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[20px]"
+							>
+								<span
+									class="w-[24px] shrink-0 text-center font-mono text-[16px] font-normal leading-[1.4] text-muted"
+								>
+									15
+								</span>
+								<div
+									class="flex min-w-0 items-center gap-[12px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-15.png"
+										alt=""
+										width="24"
+										height="24"
+										class="h-6 w-6 shrink-0"
+									/>
+									<h3
+										class="truncate text-[22px] font-semibold leading-[1.4] text-white"
+									>
+										Maria Bergson
+									</h3>
+								</div>
+							</div>
+							<div
+								class="flex shrink-0 items-center justify-end gap-[20px]"
+							>
+								<p
+									class="w-[100px] font-mono text-[16px] font-normal leading-[1.4] text-jade"
+								>
+									+1.41%
+								</p>
+								<p
+									class="w-[100px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									12.4 ETH
+								</p>
+							</div>
+						</a>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[60px] items-center justify-between rounded-[20px] bg-surface px-[20px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[20px]"
+							>
+								<span
+									class="w-[24px] shrink-0 text-center font-mono text-[16px] font-normal leading-[1.4] text-muted"
+								>
+									16
+								</span>
+								<div
+									class="flex min-w-0 items-center gap-[12px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-16.png"
+										alt=""
+										width="24"
+										height="24"
+										class="h-6 w-6 shrink-0"
+									/>
+									<h3
+										class="truncate text-[22px] font-semibold leading-[1.4] text-white"
+									>
+										Ahmad Geidt
+									</h3>
+								</div>
+							</div>
+							<div
+								class="flex shrink-0 items-center justify-end gap-[20px]"
+							>
+								<p
+									class="w-[100px] font-mono text-[16px] font-normal leading-[1.4] text-jade"
+								>
+									+1.41%
+								</p>
+								<p
+									class="w-[100px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									12.4 ETH
+								</p>
+							</div>
+						</a>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[60px] items-center justify-between rounded-[20px] bg-surface px-[20px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[20px]"
+							>
+								<span
+									class="w-[24px] shrink-0 text-center font-mono text-[16px] font-normal leading-[1.4] text-muted"
+								>
+									17
+								</span>
+								<div
+									class="flex min-w-0 items-center gap-[12px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-17.png"
+										alt=""
+										width="24"
+										height="24"
+										class="h-6 w-6 shrink-0"
+									/>
+									<h3
+										class="truncate text-[22px] font-semibold leading-[1.4] text-white"
+									>
+										Skylar Mango
+									</h3>
+								</div>
+							</div>
+							<div
+								class="flex shrink-0 items-center justify-end gap-[20px]"
+							>
+								<p
+									class="w-[100px] font-mono text-[16px] font-normal leading-[1.4] text-jade"
+								>
+									+1.41%
+								</p>
+								<p
+									class="w-[100px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									12.4 ETH
+								</p>
+							</div>
+						</a>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[60px] items-center justify-between rounded-[20px] bg-surface px-[20px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[20px]"
+							>
+								<span
+									class="w-[24px] shrink-0 text-center font-mono text-[16px] font-normal leading-[1.4] text-muted"
+								>
+									18
+								</span>
+								<div
+									class="flex min-w-0 items-center gap-[12px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-02.png"
+										alt=""
+										width="24"
+										height="24"
+										class="h-6 w-6 shrink-0"
+									/>
+									<h3
+										class="truncate text-[22px] font-semibold leading-[1.4] text-white"
+									>
+										Rayna Geidt
+									</h3>
+								</div>
+							</div>
+							<div
+								class="flex shrink-0 items-center justify-end gap-[20px]"
+							>
+								<p
+									class="w-[100px] font-mono text-[16px] font-normal leading-[1.4] text-jade"
+								>
+									+1.41%
+								</p>
+								<p
+									class="w-[100px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									12.4 ETH
+								</p>
+							</div>
+						</a>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[60px] items-center justify-between rounded-[20px] bg-surface px-[20px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[20px]"
+							>
+								<span
+									class="w-[24px] shrink-0 text-center font-mono text-[16px] font-normal leading-[1.4] text-muted"
+								>
+									19
+								</span>
+								<div
+									class="flex min-w-0 items-center gap-[12px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-01.png"
+										alt=""
+										width="24"
+										height="24"
+										class="h-6 w-6 shrink-0"
+									/>
+									<h3
+										class="truncate text-[22px] font-semibold leading-[1.4] text-white"
+									>
+										Marley Rosser
+									</h3>
+								</div>
+							</div>
+							<div
+								class="flex shrink-0 items-center justify-end gap-[20px]"
+							>
+								<p
+									class="w-[100px] font-mono text-[16px] font-normal leading-[1.4] text-jade"
+								>
+									+1.41%
+								</p>
+								<p
+									class="w-[100px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									12.4 ETH
+								</p>
+							</div>
+						</a>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[60px] items-center justify-between rounded-[20px] bg-surface px-[20px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[20px]"
+							>
+								<span
+									class="w-[24px] shrink-0 text-center font-mono text-[16px] font-normal leading-[1.4] text-muted"
+								>
+									20
+								</span>
+								<div
+									class="flex min-w-0 items-center gap-[12px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-05.png"
+										alt=""
+										width="24"
+										height="24"
+										class="h-6 w-6 shrink-0"
+									/>
+									<h3
+										class="truncate text-[22px] font-semibold leading-[1.4] text-white"
+									>
+										Tatiana Philips
+									</h3>
+								</div>
+							</div>
+							<div
+								class="flex shrink-0 items-center justify-end gap-[20px]"
+							>
+								<p
+									class="w-[100px] font-mono text-[16px] font-normal leading-[1.4] text-jade"
+								>
+									+1.41%
+								</p>
+								<p
+									class="w-[100px] font-mono text-[16px] font-normal leading-[1.4] text-white"
+								>
+									12.4 ETH
+								</p>
+							</div>
+						</a>
+					</div>
+
+					<div class="flex flex-col gap-[20px] md:hidden">
+						<div
+							class="flex items-center justify-between rounded-[20px] border border-surface px-[10px] py-[12px]"
+						>
+							<div class="flex flex-1 items-center gap-[10px]">
+								<span
+									class="w-[24px] shrink-0 text-center font-mono text-[16px] font-normal leading-[1.4] text-muted"
+									>#</span
+								>
+								<span
+									class="font-mono text-[12px] font-normal leading-[1.1] text-muted"
+									>Artist</span
+								>
+							</div>
+							<span
+								class="w-[80px] shrink-0 font-mono text-[12px] font-normal leading-[1.1] text-muted"
+								>Volume</span
+							>
+						</div>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[50px] items-center justify-between rounded-[20px] bg-surface px-[10px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[10px]"
+							>
+								<span
+									class="w-[24px] shrink-0 text-center font-mono text-[12px] font-normal leading-[1.1] text-muted"
+								>
+									1
+								</span>
+								<div
+									class="flex min-w-0 flex-1 items-center gap-[12px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-10.png"
+										alt=""
+										width="24"
+										height="24"
+										class="h-6 w-6 shrink-0"
+									/>
+									<h3
+										class="truncate text-[16px] font-normal leading-[1.4] text-white"
+									>
+										Zain Dokidis
+									</h3>
+								</div>
+							</div>
+							<p
+								class="w-[80px] shrink-0 font-mono text-[12px] font-normal leading-[1.1] text-white"
+							>
+								12.4 ETH
+							</p>
+						</a>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[50px] items-center justify-between rounded-[20px] bg-surface px-[10px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[10px]"
+							>
+								<span
+									class="w-[24px] shrink-0 text-center font-mono text-[12px] font-normal leading-[1.1] text-muted"
+								>
+									2
+								</span>
+								<div
+									class="flex min-w-0 flex-1 items-center gap-[12px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-14.png"
+										alt=""
+										width="24"
+										height="24"
+										class="h-6 w-6 shrink-0"
+									/>
+									<h3
+										class="truncate text-[16px] font-normal leading-[1.4] text-white"
+									>
+										Ruben Vetrovs
+									</h3>
+								</div>
+							</div>
+							<p
+								class="w-[80px] shrink-0 font-mono text-[12px] font-normal leading-[1.1] text-white"
+							>
+								12.4 ETH
+							</p>
+						</a>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[50px] items-center justify-between rounded-[20px] bg-surface px-[10px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[10px]"
+							>
+								<span
+									class="w-[24px] shrink-0 text-center font-mono text-[12px] font-normal leading-[1.1] text-muted"
+								>
+									3
+								</span>
+								<div
+									class="flex min-w-0 flex-1 items-center gap-[12px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-07.png"
+										alt=""
+										width="24"
+										height="24"
+										class="h-6 w-6 shrink-0"
+									/>
+									<h3
+										class="truncate text-[16px] font-normal leading-[1.4] text-white"
+									>
+										Maren Franci
+									</h3>
+								</div>
+							</div>
+							<p
+								class="w-[80px] shrink-0 font-mono text-[12px] font-normal leading-[1.1] text-white"
+							>
+								12.4 ETH
+							</p>
+						</a>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[50px] items-center justify-between rounded-[20px] bg-surface px-[10px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[10px]"
+							>
+								<span
+									class="w-[24px] shrink-0 text-center font-mono text-[12px] font-normal leading-[1.1] text-muted"
+								>
+									4
+								</span>
+								<div
+									class="flex min-w-0 flex-1 items-center gap-[12px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-07.png"
+										alt=""
+										width="24"
+										height="24"
+										class="h-6 w-6 shrink-0"
+									/>
+									<h3
+										class="truncate text-[16px] font-normal leading-[1.4] text-white"
+									>
+										Emerson Carder
+									</h3>
+								</div>
+							</div>
+							<p
+								class="w-[80px] shrink-0 font-mono text-[12px] font-normal leading-[1.1] text-white"
+							>
+								12.4 ETH
+							</p>
+						</a>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[50px] items-center justify-between rounded-[20px] bg-surface px-[10px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[10px]"
+							>
+								<span
+									class="w-[24px] shrink-0 text-center font-mono text-[12px] font-normal leading-[1.1] text-muted"
+								>
+									5
+								</span>
+								<div
+									class="flex min-w-0 flex-1 items-center gap-[12px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-03.png"
+										alt=""
+										width="24"
+										height="24"
+										class="h-6 w-6 shrink-0"
+									/>
+									<h3
+										class="truncate text-[16px] font-normal leading-[1.4] text-white"
+									>
+										Zain Botosh
+									</h3>
+								</div>
+							</div>
+							<p
+								class="w-[80px] shrink-0 font-mono text-[12px] font-normal leading-[1.1] text-white"
+							>
+								12.4 ETH
+							</p>
+						</a>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[50px] items-center justify-between rounded-[20px] bg-surface px-[10px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[10px]"
+							>
+								<span
+									class="w-[24px] shrink-0 text-center font-mono text-[12px] font-normal leading-[1.1] text-muted"
+								>
+									6
+								</span>
+								<div
+									class="flex min-w-0 flex-1 items-center gap-[12px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-05.png"
+										alt=""
+										width="24"
+										height="24"
+										class="h-6 w-6 shrink-0"
+									/>
+									<h3
+										class="truncate text-[16px] font-normal leading-[1.4] text-white"
+									>
+										Talan Korsgaard
+									</h3>
+								</div>
+							</div>
+							<p
+								class="w-[80px] shrink-0 font-mono text-[12px] font-normal leading-[1.1] text-white"
+							>
+								12.4 ETH
+							</p>
+						</a>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[50px] items-center justify-between rounded-[20px] bg-surface px-[10px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[10px]"
+							>
+								<span
+									class="w-[24px] shrink-0 text-center font-mono text-[12px] font-normal leading-[1.1] text-muted"
+								>
+									7
+								</span>
+								<div
+									class="flex min-w-0 flex-1 items-center gap-[12px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-08.png"
+										alt=""
+										width="24"
+										height="24"
+										class="h-6 w-6 shrink-0"
+									/>
+									<h3
+										class="truncate text-[16px] font-normal leading-[1.4] text-white"
+									>
+										Haylie Dias
+									</h3>
+								</div>
+							</div>
+							<p
+								class="w-[80px] shrink-0 font-mono text-[12px] font-normal leading-[1.1] text-white"
+							>
+								12.4 ETH
+							</p>
+						</a>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[50px] items-center justify-between rounded-[20px] bg-surface px-[10px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[10px]"
+							>
+								<span
+									class="w-[24px] shrink-0 text-center font-mono text-[12px] font-normal leading-[1.1] text-muted"
+								>
+									8
+								</span>
+								<div
+									class="flex min-w-0 flex-1 items-center gap-[12px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-08.png"
+										alt=""
+										width="24"
+										height="24"
+										class="h-6 w-6 shrink-0"
+									/>
+									<h3
+										class="truncate text-[16px] font-normal leading-[1.4] text-white"
+									>
+										James Donin
+									</h3>
+								</div>
+							</div>
+							<p
+								class="w-[80px] shrink-0 font-mono text-[12px] font-normal leading-[1.1] text-white"
+							>
+								12.4 ETH
+							</p>
+						</a>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[50px] items-center justify-between rounded-[20px] bg-surface px-[10px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[10px]"
+							>
+								<span
+									class="w-[24px] shrink-0 text-center font-mono text-[12px] font-normal leading-[1.1] text-muted"
+								>
+									9
+								</span>
+								<div
+									class="flex min-w-0 flex-1 items-center gap-[12px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-03.png"
+										alt=""
+										width="24"
+										height="24"
+										class="h-6 w-6 shrink-0"
+									/>
+									<h3
+										class="truncate text-[16px] font-normal leading-[1.4] text-white"
+									>
+										Erin Siphron
+									</h3>
+								</div>
+							</div>
+							<p
+								class="w-[80px] shrink-0 font-mono text-[12px] font-normal leading-[1.1] text-white"
+							>
+								12.4 ETH
+							</p>
+						</a>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[50px] items-center justify-between rounded-[20px] bg-surface px-[10px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[10px]"
+							>
+								<span
+									class="w-[24px] shrink-0 text-center font-mono text-[12px] font-normal leading-[1.1] text-muted"
+								>
+									10
+								</span>
+								<div
+									class="flex min-w-0 flex-1 items-center gap-[12px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-08.png"
+										alt=""
+										width="24"
+										height="24"
+										class="h-6 w-6 shrink-0"
+									/>
+									<h3
+										class="truncate text-[16px] font-normal leading-[1.4] text-white"
+									>
+										Cristofer Levin
+									</h3>
+								</div>
+							</div>
+							<p
+								class="w-[80px] shrink-0 font-mono text-[12px] font-normal leading-[1.1] text-white"
+							>
+								12.4 ETH
+							</p>
+						</a>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[50px] items-center justify-between rounded-[20px] bg-surface px-[10px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[10px]"
+							>
+								<span
+									class="w-[24px] shrink-0 text-center font-mono text-[12px] font-normal leading-[1.1] text-muted"
+								>
+									11
+								</span>
+								<div
+									class="flex min-w-0 flex-1 items-center gap-[12px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-04.png"
+										alt=""
+										width="24"
+										height="24"
+										class="h-6 w-6 shrink-0"
+									/>
+									<h3
+										class="truncate text-[16px] font-normal leading-[1.4] text-white"
+									>
+										Alena Schleifer
+									</h3>
+								</div>
+							</div>
+							<p
+								class="w-[80px] shrink-0 font-mono text-[12px] font-normal leading-[1.1] text-white"
+							>
+								12.4 ETH
+							</p>
+						</a>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[50px] items-center justify-between rounded-[20px] bg-surface px-[10px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[10px]"
+							>
+								<span
+									class="w-[24px] shrink-0 text-center font-mono text-[12px] font-normal leading-[1.1] text-muted"
+								>
+									12
+								</span>
+								<div
+									class="flex min-w-0 flex-1 items-center gap-[12px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-01.png"
+										alt=""
+										width="24"
+										height="24"
+										class="h-6 w-6 shrink-0"
+									/>
+									<h3
+										class="truncate text-[16px] font-normal leading-[1.4] text-white"
+									>
+										Dulce Vetrovs
+									</h3>
+								</div>
+							</div>
+							<p
+								class="w-[80px] shrink-0 font-mono text-[12px] font-normal leading-[1.1] text-white"
+							>
+								12.4 ETH
+							</p>
+						</a>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[50px] items-center justify-between rounded-[20px] bg-surface px-[10px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[10px]"
+							>
+								<span
+									class="w-[24px] shrink-0 text-center font-mono text-[12px] font-normal leading-[1.1] text-muted"
+								>
+									13
+								</span>
+								<div
+									class="flex min-w-0 flex-1 items-center gap-[12px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-10.png"
+										alt=""
+										width="24"
+										height="24"
+										class="h-6 w-6 shrink-0"
+									/>
+									<h3
+										class="truncate text-[16px] font-normal leading-[1.4] text-white"
+									>
+										Nolan Siphron
+									</h3>
+								</div>
+							</div>
+							<p
+								class="w-[80px] shrink-0 font-mono text-[12px] font-normal leading-[1.1] text-white"
+							>
+								12.4 ETH
+							</p>
+						</a>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[50px] items-center justify-between rounded-[20px] bg-surface px-[10px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[10px]"
+							>
+								<span
+									class="w-[24px] shrink-0 text-center font-mono text-[12px] font-normal leading-[1.1] text-muted"
+								>
+									14
+								</span>
+								<div
+									class="flex min-w-0 flex-1 items-center gap-[12px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-04.png"
+										alt=""
+										width="24"
+										height="24"
+										class="h-6 w-6 shrink-0"
+									/>
+									<h3
+										class="truncate text-[16px] font-normal leading-[1.4] text-white"
+									>
+										Omar Stanton
+									</h3>
+								</div>
+							</div>
+							<p
+								class="w-[80px] shrink-0 font-mono text-[12px] font-normal leading-[1.1] text-white"
+							>
+								12.4 ETH
+							</p>
+						</a>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[50px] items-center justify-between rounded-[20px] bg-surface px-[10px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[10px]"
+							>
+								<span
+									class="w-[24px] shrink-0 text-center font-mono text-[12px] font-normal leading-[1.1] text-muted"
+								>
+									15
+								</span>
+								<div
+									class="flex min-w-0 flex-1 items-center gap-[12px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-08.png"
+										alt=""
+										width="24"
+										height="24"
+										class="h-6 w-6 shrink-0"
+									/>
+									<h3
+										class="truncate text-[16px] font-normal leading-[1.4] text-white"
+									>
+										Omar Lipshutz
+									</h3>
+								</div>
+							</div>
+							<p
+								class="w-[80px] shrink-0 font-mono text-[12px] font-normal leading-[1.1] text-white"
+							>
+								12.4 ETH
+							</p>
+						</a>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[50px] items-center justify-between rounded-[20px] bg-surface px-[10px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[10px]"
+							>
+								<span
+									class="w-[24px] shrink-0 text-center font-mono text-[12px] font-normal leading-[1.1] text-muted"
+								>
+									16
+								</span>
+								<div
+									class="flex min-w-0 flex-1 items-center gap-[12px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-10.png"
+										alt=""
+										width="24"
+										height="24"
+										class="h-6 w-6 shrink-0"
+									/>
+									<h3
+										class="truncate text-[16px] font-normal leading-[1.4] text-white"
+									>
+										Terry Donin
+									</h3>
+								</div>
+							</div>
+							<p
+								class="w-[80px] shrink-0 font-mono text-[12px] font-normal leading-[1.1] text-white"
+							>
+								12.4 ETH
+							</p>
+						</a>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[50px] items-center justify-between rounded-[20px] bg-surface px-[10px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[10px]"
+							>
+								<span
+									class="w-[24px] shrink-0 text-center font-mono text-[12px] font-normal leading-[1.1] text-muted"
+								>
+									17
+								</span>
+								<div
+									class="flex min-w-0 flex-1 items-center gap-[12px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-06.png"
+										alt=""
+										width="24"
+										height="24"
+										class="h-6 w-6 shrink-0"
+									/>
+									<h3
+										class="truncate text-[16px] font-normal leading-[1.4] text-white"
+									>
+										Erin Botosh
+									</h3>
+								</div>
+							</div>
+							<p
+								class="w-[80px] shrink-0 font-mono text-[12px] font-normal leading-[1.1] text-white"
+							>
+								12.4 ETH
+							</p>
+						</a>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[50px] items-center justify-between rounded-[20px] bg-surface px-[10px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[10px]"
+							>
+								<span
+									class="w-[24px] shrink-0 text-center font-mono text-[12px] font-normal leading-[1.1] text-muted"
+								>
+									18
+								</span>
+								<div
+									class="flex min-w-0 flex-1 items-center gap-[12px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-14.png"
+										alt=""
+										width="24"
+										height="24"
+										class="h-6 w-6 shrink-0"
+									/>
+									<h3
+										class="truncate text-[16px] font-normal leading-[1.4] text-white"
+									>
+										Cheyenne Rhiel
+									</h3>
+								</div>
+							</div>
+							<p
+								class="w-[80px] shrink-0 font-mono text-[12px] font-normal leading-[1.1] text-white"
+							>
+								12.4 ETH
+							</p>
+						</a>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[50px] items-center justify-between rounded-[20px] bg-surface px-[10px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[10px]"
+							>
+								<span
+									class="w-[24px] shrink-0 text-center font-mono text-[12px] font-normal leading-[1.1] text-muted"
+								>
+									19
+								</span>
+								<div
+									class="flex min-w-0 flex-1 items-center gap-[12px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-09.png"
+										alt=""
+										width="24"
+										height="24"
+										class="h-6 w-6 shrink-0"
+									/>
+									<h3
+										class="truncate text-[16px] font-normal leading-[1.4] text-white"
+									>
+										Jaxson Vaccaro
+									</h3>
+								</div>
+							</div>
+							<p
+								class="w-[80px] shrink-0 font-mono text-[12px] font-normal leading-[1.1] text-white"
+							>
+								12.4 ETH
+							</p>
+						</a>
+
+						<a
+							href="ArtistPage.html"
+							class="flex h-[50px] items-center justify-between rounded-[20px] bg-surface px-[10px]"
+						>
+							<div
+								class="flex min-w-0 flex-1 items-center gap-[10px]"
+							>
+								<span
+									class="w-[24px] shrink-0 text-center font-mono text-[12px] font-normal leading-[1.1] text-muted"
+								>
+									20
+								</span>
+								<div
+									class="flex min-w-0 flex-1 items-center gap-[12px]"
+								>
+									<img
+										src="accets/img/Rankings/artist-avatar-09.png"
+										alt=""
+										width="24"
+										height="24"
+										class="h-6 w-6 shrink-0"
+									/>
+									<h3
+										class="truncate text-[16px] font-normal leading-[1.4] text-white"
+									>
+										Jordyn Dias
+									</h3>
+								</div>
+							</div>
+							<p
+								class="w-[80px] shrink-0 font-mono text-[12px] font-normal leading-[1.1] text-white"
+							>
+								12.4 ETH
+							</p>
+						</a>
+					</div>
+				</div>
+			</section>
+		</main>
+
+		<footer
+			class="relative -mt-[2px] bg-surface py-[40px]"
+			aria-labelledby="footer-heading"
+		>
+			<h2 id="footer-heading" class="sr-only">NFT Marketplace footer</h2>
+
+			<div
+				class="mx-auto w-full px-[30px] md:max-w-[834px] md:px-[72px] lg:max-w-[987px] lg:px-0"
+			>
+				<div
+					class="flex flex-col gap-[30px] lg:flex-row lg:items-start lg:justify-between"
+				>
+					<div
+						class="flex flex-col gap-[20px] lg:w-[327px] lg:shrink-0 lg:gap-[30px]"
+					>
+						<a
+							href="index.html"
+							class="inline-flex w-fit items-center rounded-lg"
+							aria-label="NFT Marketplace — home"
+						>
+							<img
+								src="accets/img/Homepage/site/logo.svg"
+								alt="NFT Marketplace"
+								width="243"
+								height="32"
+								class="hidden h-8 w-auto lg:block"
+							/>
+							<img
+								src="accets/img/Homepage/site/logo-small.svg"
+								alt="NFT Marketplace"
+								width="183"
+								height="24"
+								class="h-6 w-auto lg:hidden"
+							/>
+						</a>
+
+						<div class="flex flex-col gap-[20px]">
+							<p
+								class="max-w-none text-[16px] font-normal leading-[1.4] text-light lg:max-w-[240px]"
+							>
+								NFT marketplace UI created with Anima for Figma.
+							</p>
+
+							<div class="flex flex-col gap-[15px]">
+								<p
+									class="text-[16px] font-normal leading-[1.4] text-light lg:leading-[18px]"
+								>
+									Join our community
+								</p>
+								<div class="flex items-center gap-[10px]">
+									<a
+										href="https://discord.com/invite/eQxkYTNxSp"
+										target="_blank"
+										rel="noopener noreferrer"
+										aria-label="NFT Marketplace on Discord"
+										class="inline-flex h-8 w-8 items-center justify-center rounded-lg"
+									>
+										<img
+											src="accets/img/Homepage/site/icon-discord.svg"
+											alt=""
+											width="32"
+											height="32"
+											class="h-8 w-8"
+										/>
+									</a>
+									<a
+										href="https://www.youtube.com/channel/UCXqr0Ca-b73rU9zcpSBJ5cw"
+										target="_blank"
+										rel="noopener noreferrer"
+										aria-label="NFT Marketplace on YouTube"
+										class="inline-flex h-8 w-8 items-center justify-center rounded-lg"
+									>
+										<img
+											src="accets/img/Homepage/site/icon-youtube.svg"
+											alt=""
+											width="32"
+											height="32"
+											class="h-8 w-8"
+										/>
+									</a>
+									<a
+										href="https://twitter.com/animaapp?lang=en"
+										target="_blank"
+										rel="noopener noreferrer"
+										aria-label="NFT Marketplace on Twitter"
+										class="inline-flex h-8 w-8 items-center justify-center rounded-lg"
+									>
+										<img
+											src="accets/img/Homepage/site/icon-twitter.svg"
+											alt=""
+											width="32"
+											height="32"
+											class="h-8 w-8"
+										/>
+									</a>
+									<a
+										href="https://www.instagram.com/animaapp/?hl=en"
+										target="_blank"
+										rel="noopener noreferrer"
+										aria-label="NFT Marketplace on Instagram"
+										class="inline-flex h-8 w-8 items-center justify-center rounded-lg"
+									>
+										<img
+											src="accets/img/Homepage/site/icon-instagram.svg"
+											alt=""
+											width="32"
+											height="32"
+											class="h-8 w-8"
+										/>
+									</a>
+								</div>
+							</div>
+						</div>
+					</div>
+
+					<nav
+						class="flex flex-col gap-[20px] lg:w-[240px] lg:shrink-0 lg:gap-[25px]"
+						aria-label="Footer navigation"
+					>
+						<h3
+							class="font-mono text-[22px] font-bold leading-[1.6] text-white"
+						>
+							Explore
+						</h3>
+						<div
+							class="flex flex-col items-start gap-[20px] text-[16px] font-normal leading-[1.4] text-light"
+						>
+							<a
+								href="Marketplace.html"
+								class="hover:text-primary"
+								>Marketplace</a
+							>
+							<a href="Rankings.html" class="hover:text-primary"
+								>Rankings</a
+							>
+							<a
+								href="ConnectWallet.html"
+								class="hover:text-primary"
+								>Connect a wallet</a
+							>
+						</div>
+					</nav>
+
+					<div
+						class="flex flex-col gap-[20px] lg:w-[420px] lg:shrink-0 lg:gap-[25px]"
+					>
+						<h3
+							class="font-mono text-[22px] font-bold leading-[1.6] text-white"
+						>
+							Join Our Weekly Digest
+						</h3>
+
+						<div class="flex flex-col gap-[20px]">
+							<p
+								class="max-w-none text-[16px] font-normal leading-[1.4] text-light lg:max-w-[330px]"
+							>
+								Get exclusive promotions &amp; updates straight
+								to your inbox.
+							</p>
+
+							<form
+								class="flex w-full flex-col gap-[16px] md:hidden"
+								action="#"
+								method="post"
+							>
+								<label for="footer-email-mobile" class="sr-only"
+									>Email address</label
+								>
+								<input
+									id="footer-email-mobile"
+									name="email"
+									type="email"
+									autocomplete="email"
+									required
+									placeholder="Enter Your Email Address"
+									class="subscribe-input h-[46px] w-full rounded-[20px] border border-muted bg-white px-[20px] text-[16px] font-normal leading-[1.4] text-ink"
+								/>
+								<button
+									type="submit"
+									class="inline-flex h-[46px] w-full items-center justify-center gap-[12px] rounded-[20px] bg-primary px-[50px] text-[16px] font-semibold leading-[1.4] text-white hover:bg-primary-dark"
+								>
+									<img
+										src="accets/img/Homepage/site/icon-envelope.svg"
+										alt=""
+										width="20"
+										height="20"
+										class="h-5 w-5"
+									/>
+									<span>Subscribe</span>
+								</button>
+							</form>
+
+							<form
+								class="hidden w-full md:block md:w-[420px]"
+								action="#"
+								method="post"
+							>
+								<div
+									class="subscribe-field flex h-[60px] items-center rounded-[20px] bg-white pl-[20px]"
+								>
+									<label for="footer-email" class="sr-only"
+										>Email address</label
+									>
+									<input
+										id="footer-email"
+										name="email"
+										type="email"
+										autocomplete="email"
+										required
+										placeholder="Enter your email here"
+										class="subscribe-input h-full min-w-0 flex-1 rounded-none border-0 bg-transparent px-0 text-[16px] font-normal leading-[1.4] text-ink"
+									/>
+									<button
+										type="submit"
+										class="inline-flex h-[60px] w-auto shrink-0 items-center justify-center rounded-[20px] bg-primary px-[50px] text-[16px] font-semibold leading-[1.4] text-white hover:bg-primary-dark"
+									>
+										Subscribe
+									</button>
+								</div>
+							</form>
+						</div>
+					</div>
+				</div>
+
+				<div
+					class="mt-[30px] border-t border-muted pt-[20px] md:mt-[49px] lg:mt-[30px]"
+				>
+					<p class="text-[12px] font-normal leading-[1.1] text-light">
+						© NFT Market. Use this template freely.
+					</p>
+				</div>
+			</div>
+		</footer>
+	</body>
+</html>
